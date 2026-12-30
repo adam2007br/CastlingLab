@@ -10,6 +10,8 @@ Conecta tu usuario de chess.com o de Lichess. Tu entrenador revisa cada jugada c
 
 **Español** · [English](https://github.com/adam2007br/CastlingLab/blob/main/README.en.md)
 
+### [Abrir CastlingLab →](https://castlinglab.com)
+
 <img src="docs/demo.es.gif" alt="CastlingLab" width="860">
 
 [Funciones](#funciones) · [Cómo funciona](#cómo-funciona) · [El análisis](#cómo-funciona-el-análisis) · [Precisión](#precisión) · [Autor](#autor)

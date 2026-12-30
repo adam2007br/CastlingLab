@@ -10,6 +10,8 @@ Connect your chess.com or Lichess username. Your coach reviews every move with S
 
 [Español](https://github.com/adam2007br/CastlingLab/blob/main/README.md) · **English**
 
+### [Open CastlingLab →](https://castlinglab.com/en/)
+
 <img src="docs/demo.en.gif" alt="CastlingLab" width="860">
 
 [Features](#features) · [How it works](#how-it-works) · [The analysis](#how-the-analysis-works) · [Accuracy](#accuracy) · [Author](#author)
