@@ -1,0 +1,23 @@
+{
+ "name": "ajedrez-web",
+ "private": true,
+ "scripts": {
+  "build": "node montar.js"
+ },
+ "dependencies": {
+  "@fontsource-variable/gabarito": "^6.0.0",
+  "@fontsource-variable/geist": "^6.0.1",
+  "@fontsource-variable/geist-mono": "^6.0.1",
+  "@fontsource-variable/noto-sans-arabic": "^6.0.0",
+  "@fontsource-variable/space-grotesk": "^6.0.1",
+  "@fontsource/gloock": "^6.0.0",
+  "@fontsource/patrick-hand": "^6.0.1",
+  "@fontsource/pixelify-sans": "^6.0.0",
+  "chess.js": "^1.4.0",
+  "stockfish": "19.0.2"
+ },
+ "devDependencies": {
+  "acorn": "^8.19.2",
+  "rtlcss": "^4.6.0"
+ }
+}

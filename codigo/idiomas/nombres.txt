@@ -1,0 +1,38 @@
+Exchange¦d'échange¦Abtausch¦兑换¦التبادل
+Delayed Exchange¦d'échange différé¦verzögerte Abtausch¦延迟兑换¦التبادل المؤجل
+Advance¦d'avance¦Vorstoß¦推进¦التقدم
+Fianchetto¦du fianchetto¦Fianchetto¦侧翼出象¦الفيانكيتو
+Center¦du centre¦Zentrums¦中心¦الوسط
+Knight¦du cavalier¦Springer¦马¦الحصان
+Bishop¦du fou¦Läufer¦象¦الفيل
+Bishop's¦du fou¦Läufer¦象¦الفيل
+Queen's Knight¦du cavalier dame¦Damenspringer¦后翼马¦حصان الوزير
+King's Knight¦du cavalier roi¦Königsspringer¦王翼马¦حصان الملك
+Two Knights¦des deux cavaliers¦Zweispringer¦双马¦الحصانين
+Three Knights¦des trois cavaliers¦Dreispringer¦三马¦الأحصنة الثلاثة
+Four Knights¦des quatre cavaliers¦Vierspringer¦四马¦الأحصنة الأربعة
+Four Pawns¦des quatre pions¦Vierbauern¦四兵¦البيادق الأربعة
+Poisoned Pawn¦du pion empoisonné¦Vergifteter-Bauer¦毒兵¦البيدق المسموم
+Wing¦de l'aile¦Flügel¦侧翼¦الجناح
+Pin¦du clouage¦Fesselungs¦牵制¦الربط
+Retreat¦du repli¦Rückzugs¦后撤¦الانسحاب
+Hedgehog¦du hérisson¦Igel¦刺猬¦القنفذ
+Dragon¦du dragon¦Drachen¦龙式¦التنين
+Stonewall¦Stonewall¦Stonewall¦石墙¦الجدار الحجري
+Moscow¦de Moscou¦Moskauer¦莫斯科¦موسكو
+Berlin¦de Berlin¦Berliner¦柏林¦برلين
+Paris¦de Paris¦Pariser¦巴黎¦باريس
+Vienna¦de Vienne¦Wiener¦维也纳¦فيينا
+London¦de Londres¦Londoner¦伦敦¦لندن
+Leningrad¦de Leningrad¦Leningrader¦列宁格勒¦لينينغراد
+Warsaw¦de Varsovie¦Warschauer¦华沙¦وارسو
+Zurich¦de Zurich¦Zürcher¦苏黎世¦زيورخ
+New York¦de New York¦New-Yorker¦纽约¦نيويورك
+King's Indian¦est-indienne¦Königsindische¦王翼印度¦الهندي للملك
+Queen's Indian¦ouest-indienne¦Damenindische¦后翼印度¦الهندي للوزير
+Nimzo-Indian¦nimzo-indienne¦Nimzoindische¦尼姆佐-印度¦النيمزو-هندي
+Old Indian¦vieille-indienne¦Altindische¦古印度¦الهندي القديم
+Smith-Morra Gambit¦du gambit Smith-Morra¦Smith-Morra-Gambit-¦史密斯-莫拉弃兵¦غامبيت سميث-مورا
+Classical Fianchetto¦du fianchetto classique¦klassische Fianchetto¦古典侧翼出象¦الفيانكيتو الكلاسيكي
+Scheveningen¦de Scheveningen¦Scheveninger¦舍维宁根¦سخيفينينغن
+Semi-Slav¦semi-slave¦Semi-Slawische¦半斯拉夫¦شبه السلافي

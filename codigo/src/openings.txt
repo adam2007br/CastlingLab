@@ -1,0 +1,1316 @@
+# italiana|Apertura Italiana|w|Fácil|Desarrollas rápido y apuntas al punto f7, el más débil de las negras. La mejor para empezar.
+= Giuoco Piano tranquilo
+e4 > Ocupas el centro y abres paso al alfil y a la dama.
+e5
+Nf3 > Desarrollas y atacas el peón de e5 a la vez.
+Nc6
+Bc4 > El alfil apunta a f7, que solo defiende el rey.
+Bc5
+c3 > Preparas d4 para tener un centro fuerte.
+Nf6
+d3 > Defiendes e4 sin prisas. Es el plan más sólido.
+d6
+O-O > Rey a salvo antes de atacar.
+O-O
+Re1 > La torre refuerza e4 y prepara d4.
+a6
+= Defensa de los Dos Caballos con Cg5
+e4 > Ocupas el centro.
+e5
+Nf3 > Atacas e5.
+Nc6
+Bc4 > Apuntas a f7.
+Nf6
+Ng5 > Segundo atacante sobre f7. Las negras ya no pueden defenderlo con piezas.
+d5
+exd5 > Capturas y atacas el caballo de c6.
+Na5
+Bb5+ > Sacas el alfil del ataque dando jaque.
+c6
+dxc6 > Ganas un segundo peón.
+bxc6
+Bd3 > Guardas el alfil y defiendes el caballo de g5 indirectamente, con la dama lista para f3.
+= Gambito Evans
+e4 > Ocupas el centro.
+e5
+Nf3 > Atacas e5.
+Nc6
+Bc4 > Apuntas a f7.
+Bc5
+b4 > Das un peón para ganar tiempo y montar un gran centro.
+Bxb4
+c3 > Atacas el alfil y preparas d4.
+Ba5
+d4 > Abres el centro con todas tus piezas a punto.
+exd4
+O-O > Primero el rey: la compensación no se escapa.
+d6
+cxd4 > Centro ideal.
+Bb6
+Nc3 > Desarrollas y miras a d5.
+# espanola|Apertura Española|w|Media|Presionas el caballo que defiende e5. Es estratégica y dura para toda la vida.
+= Línea principal cerrada
+e4 > Ocupas el centro.
+e5
+Nf3 > Atacas e5.
+Nc6
+Bb5 > Presionas el caballo que defiende e5.
+a6
+Ba4 > Mantienes la presión sin cambiar piezas.
+Nf6
+O-O > Enrocas: si toman en e4, recuperas el peón con la torre en e1.
+Be7
+Re1 > Ahora sí defiendes e4.
+b5
+Bb3 > El alfil pasa a mirar f7.
+d6
+c3 > Preparas d4 y das una casilla de retirada al alfil.
+O-O
+h3 > Evitas la clavada Ag4 antes de jugar d4.
+= Variante del cambio
+e4 > Ocupas el centro.
+e5
+Nf3 > Atacas e5.
+Nc6
+Bb5 > Presionas el caballo.
+a6
+Bxc6 > Doblas sus peones: en un final tendrás ventaja en el flanco de rey.
+dxc6
+O-O > Ahora amenazas de verdad tomar en e5.
+f6
+d4 > Abres el centro, donde tú estás mejor desarrollado.
+exd4
+Nxd4 > Recuperas el peón con un caballo centralizado.
+# escocesa|Apertura Escocesa|w|Fácil|Abres el centro en la jugada 3. Juego directo y con poca teoría.
+= Con Cf6
+e4 > Ocupas el centro.
+e5
+Nf3 > Atacas e5.
+Nc6
+d4 > Rompes el centro enseguida.
+exd4
+Nxd4 > Recuperas el peón y centralizas el caballo.
+Nf6
+Nxc6 > Cambias para poder avanzar e5 con ganancia de tiempo.
+bxc6
+e5 > Echas el caballo de f6.
+Qe7
+Qe2 > Defiendes e5: el peón estaba clavado contra tu rey.
+Nd5
+c4 > Vuelves a atacar el caballo y ganas espacio.
+= Con Ac5
+e4 > Ocupas el centro.
+e5
+Nf3 > Atacas e5.
+Nc6
+d4 > Rompes el centro.
+exd4
+Nxd4 > Recuperas el peón.
+Bc5
+Be3 > Defiendes el caballo y desarrollas.
+Qf6
+c3 > Refuerzas d4, que estaba atacado tres veces.
+Nge7
+Bc4 > Desarrollas hacia f7 y preparas el enroque.
+# londres|Sistema Londres|w|Fácil|Casi siempre haces las mismas jugadas, juegue lo que juegue el rival. Muy cómoda para aprender planes.
+= Contra d5 y c5
+d4 > Ocupas el centro.
+d5
+Bf4 > Sacas el alfil antes de cerrarlo con e3. Es la clave del sistema.
+Nf6
+e3 > Defiendes d4 y abres el otro alfil.
+c5
+c3 > Haces una pirámide de peones muy sólida.
+Nc6
+Nd2 > El caballo va a d2 para apoyar e4 y no tapar el peón de c3.
+e6
+Ngf3 > Desarrollas y controlas e5.
+Bd6
+Bg3 > Si cambian, abres la columna h para tu torre.
+O-O
+Bd3 > El alfil apunta a h7, el objetivo del ataque.
+= Contra la India de Rey
+d4 > Ocupas el centro.
+Nf6
+Bf4 > La misma idea: el alfil sale primero.
+g6
+e3 > Refuerzas d4.
+Bg7
+Nf3 > Desarrollas.
+O-O
+Be2 > Aquí el alfil está mejor en e2, porque g6 frena el ataque a h7.
+d6
+h3 > Dejas h2 libre para que no te cambien el alfil con Ch5.
+c5
+c3 > Mantienes la pirámide.
+# gambitodama|Gambito de Dama|w|Media|Ofreces el peón de c para dominar el centro. No es un gambito de verdad: casi siempre lo recuperas.
+= Rehusado con e6
+d4 > Ocupas el centro.
+d5
+c4 > Atacas d5 para desviar ese peón.
+e6
+Nc3 > Más presión sobre d5.
+Nf6
+Bg5 > Clavas el caballo que defiende d5.
+Be7
+e3 > Abres el alfil de f1.
+O-O
+Nf3 > Completas el desarrollo del flanco de rey.
+h6
+Bh4 > Conservas la clavada.
+= Aceptado
+d4 > Ocupas el centro.
+d5
+c4 > Ofreces el peón.
+dxc4
+Nf3 > Evitas e5 y desarrollas. El peón no se escapa.
+Nf6
+e3 > Ahora el alfil ataca c4.
+e6
+Bxc4 > Recuperas el peón con buen desarrollo.
+c5
+O-O > Rey a salvo.
+a6
+a4 > Frenas b5.
+# vienesa|Apertura Vienesa|w|Media|Preparas f4 para atacar en el flanco de rey. Sorprende mucho en partidas rápidas.
+= Gambito vienés con d5
+e4 > Ocupas el centro.
+e5
+Nc3 > Defiendes e4 y dejas libre el peón de f.
+Nf6
+f4 > El gambito: atacas e5.
+d5
+fxe5 > Capturas en el centro.
+Nxe4
+Nf3 > Desarrollas y evitas Dh4+.
+Be7
+d4 > Construyes un centro fuerte.
+O-O
+Bd3 > Atacas el caballo de e4.
+= Si toman en f4
+e4 > Ocupas el centro.
+e5
+Nc3 > Defiendes e4.
+Nf6
+f4 > Atacas e5.
+exf4
+e5 > El caballo no tiene una buena casilla y debe volver a g8.
+Ng8
+Nf3 > Desarrollas y cortas Dh4+.
+d6
+d4 > Dominas todo el centro.
+# siciliana|Defensa Siciliana|b|Media|Luchas por el centro desde el lado. Partidas desequilibradas, para jugar a ganar con negras.
+= Dragón
+e4
+c5 > Controlas d4 sin copiar a las blancas.
+Nf3
+d6 > Frenas e5 y abres el alfil.
+d4
+cxd4 > Cambias un peón lateral por uno central.
+Nxd4
+Nf6 > Desarrollas atacando e4.
+Nc3
+g6 > Preparas el alfil en g7: es el dragón.
+Be3
+Bg7 > El alfil domina la gran diagonal.
+f3
+O-O > Rey a salvo.
+Qd2
+Nc6 > Desarrollas y presionas d4.
+= Contra Alapin (c3)
+e4
+c5 > Controlas d4.
+c3
+d5 > Respondes en el centro enseguida: c3 le quita la casilla al caballo.
+exd5
+Qxd5 > Tu dama está cómoda porque no hay Cc3.
+d4
+Nf6 > Desarrollas.
+Nf3
+e6 > Abres el alfil y sostienes el centro.
+# carokann|Defensa Caro-Kann|b|Fácil|Sólida y sin complicarse. Sacas el alfil de casillas blancas antes de cerrar el centro.
+= Clásica
+e4
+c6 > Preparas d5 con apoyo.
+d4
+d5 > Discutes el centro.
+Nc3
+dxe4 > Cambias para dar aire a tu alfil.
+Nxe4
+Bf5 > Sacas el alfil atacando el caballo.
+Ng3
+Bg6 > Lo guardas en una diagonal buena.
+h4
+h6 > Das una casilla al alfil: amenazaban h5.
+Nf3
+Nd7 > Evitas Ce5 y desarrollas.
+= Avance (e5)
+e4
+c6 > Preparas d5.
+d4
+d5 > Discutes el centro.
+e5
+Bf5 > Sacas el alfil antes de jugar e6. Es lo mejor de esta defensa.
+Nf3
+e6 > Cadena de peones firme.
+Be2
+c5 > Atacas la base de su centro en d4.
+# francesa|Defensa Francesa|b|Media|Dejas que las blancas ocupen el centro y luego lo atacas con c5 y f6.
+= Avance (e5)
+e4
+e6 > Preparas d5.
+d4
+d5 > Discutes el centro.
+e5
+c5 > Atacas la base de la cadena, en d4.
+c3
+Nc6 > Más presión sobre d4.
+Nf3
+Qb6 > Tercer atacante de d4, y también miras b2.
+= Cambio
+e4
+e6 > Preparas d5.
+d4
+d5 > Discutes el centro.
+exd5
+exd5 > Recuperas, y tu alfil de c8 queda libre.
+Nf3
+Nf6 > Desarrollo natural.
+Bd3
+Bd6 > Copias el plan: alfil activo.
+O-O
+O-O > Rey a salvo.
+# escandinava|Defensa Escandinava|b|Fácil|Atacas e4 en la primera jugada. Muy poca teoría y siempre llegas a posiciones parecidas.
+= Principal con Da5
+e4
+d5 > Obligas a decidir ya en el centro.
+exd5
+Qxd5 > Recuperas el peón.
+Nc3
+Qa5 > La dama se aparta a una casilla segura y activa.
+d4
+Nf6 > Desarrollas.
+Nf3
+c6 > Das una vía de retirada a la dama y controlas d5.
+Bc4
+Bf5 > Sacas el alfil antes de jugar e6.
+# eslava|Defensa Eslava|b|Media|Defiendes d5 con el peón de c y dejas libre el alfil. Muy sólida contra d4.
+= Principal
+d4
+d5 > Ocupas el centro.
+c4
+c6 > Defiendes d5 sin encerrar el alfil de c8.
+Nf3
+Nf6 > Desarrollas.
+Nc3
+dxc4 > Tomas en el momento justo: amenazas b5.
+a4
+Bf5 > Sacas el alfil a una gran diagonal.
+e3
+e6 > Abres el alfil de f8.
+Bxc4
+Bb4 > Clavas el caballo de c3.
+# indiarey|Defensa India de Rey|b|Difícil|Cedes el centro y luego contraatacas sobre el rey blanco. Para quien le gusta atacar.
+= Clásica
+d4
+Nf6 > Controlas e4.
+c4
+g6 > Preparas el alfil en g7.
+Nc3
+Bg7 > Presiona d4 desde lejos.
+e4
+d6 > Frenas e5.
+Nf3
+O-O > Rey a salvo.
+Be2
+e5 > Es el momento de atacar el centro.
+O-O
+Nc6 > Presionas d4 y provocas d5, para luego atacar con f5.
+# pastor|Parar el mate del pastor|b|Fácil|El intento de mate en f7 más habitual. Con estas jugadas te defiendes y sales mejor.
+= Defensa con g6
+e4
+e5 > Ocupas el centro.
+Bc4
+Nc6 > Desarrollas y defiendes e5.
+Qh5
+g6 > Paras el mate en f7 y atacas la dama.
+Qf3
+Nf6 > Tapas la nueva amenaza de mate en f7 desarrollando. Ya estás mejor desarrollado.
+# legal|Celada de Légal|w|Fácil|Una trampa clásica: entregas la dama y das mate con tres piezas menores.
+= Mate de Légal
+e4 > Ocupas el centro.
+e5
+Nf3 > Atacas e5.
+d6
+Bc4 > Apuntas a f7.
+Bg4
+Nc3 > Desarrollas la pieza que hará falta para el mate.
+g6
+Nxe5 > La celada: ofreces la dama. Si toman, hay mate.
+Bxd1
+Bxf7+ > Jaque: el rey solo tiene una casilla.
+Ke7
+Nd5# > Mate con dos caballos y un alfil.
+# antinimzo|Defensa Nimzowitsch|w|Fácil|Qué hacer con blancas cuando te responden 1…Cc6. Coges el centro que te regalan y ganas tiempos atacando ese caballo.
+= Con d5 y e5
+e4 > Ocupas el centro.
+Nc6
+d4 > Dos peones en el centro: el caballo no lo impide.
+d5
+e5 > Ganas espacio y dejas mal colocado el caballo de c6.
+Bf5
+Ne2 > Preparas Cg3 para molestar al alfil.
+e6
+Ng3 > Atacas el alfil ganando un tiempo.
+Bg6
+h4 > Amenazas h5 para encerrar el alfil.
+h6
+h5 > Ganas mucho espacio en el flanco de rey.
+Bh7
+= Con e5
+e4 > Ocupas el centro.
+Nc6
+d4 > Dos peones en el centro.
+e5
+d5 > Avanzas atacando el caballo: tiene que volver a moverse.
+Nce7
+Nf3 > Desarrollas y atacas el peón de e5.
+Ng6
+h4 > Amenazas h5 para echar otra vez el caballo.
+h5
+Bg5 > Desarrollas con ataque a la dama.
+# antipirc|Defensa Pirc|w|Media|Qué hacer con blancas contra d6 y g6. Montas dama y alfil juntos, cambias su alfil de g7 y atacas el rey.
+= Ataque con Ae3 y Dd2
+e4 > Ocupas el centro.
+d6
+d4 > Dos peones en el centro.
+Nf6
+Nc3 > Defiendes e4 y desarrollas.
+g6
+Be3 > Preparas Dd2.
+Bg7
+Qd2 > Dama y alfil en la misma diagonal: el plan es Ah6.
+O-O
+f3 > Refuerzas e4 y evitas Cg4.
+c6
+O-O-O > Enrocas largo para lanzar los peones de g y h.
+# contraescandinava|Defensa Escandinava|w|Fácil|Qué hacer con blancas contra 1…d5. Capturas, atacas la dama y te desarrollas mientras ella da vueltas.
+= Contra Da5
+e4 > Ocupas el centro.
+d5
+exd5 > Capturas: la dama tendrá que salir pronto.
+Qxd5
+Nc3 > Atacas la dama y ganas un tiempo.
+Qa5
+d4 > Ocupas el centro con ventaja de desarrollo.
+Nf6
+Nf3 > Desarrollas y controlas e5.
+c6
+Bc4 > El alfil apunta a f7.
+Bf5
+Bd2 > Preparas mover el caballo de c3 atacando la dama por sorpresa.
+e6
+O-O > Rey a salvo. Vas por delante en desarrollo.
+# contraalfil|Apertura de Alfil|b|Fácil|Qué hacer con negras contra 1.e4 e5 2.Ac4. Atacas e4 enseguida y luego echas el alfil con c6 y d5.
+= Con c6 y d5
+e4
+e5 > Ocupas el centro.
+Bc4
+Nf6 > Atacas e4 y evitas de paso el mate del pastor.
+d3
+c6 > Preparas d5 para echar el alfil de c4.
+Nf3
+d5 > Ganas el centro atacando el alfil.
+exd5
+cxd5 > Recuperas con dos peones en el centro.
+Bb3
+Bd6 > Defiendes e5 y desarrollas.
+O-O
+O-O > Rey a salvo y buen centro.
+# contragiuoco|Giuoco Piano|b|Fácil|Qué hacer con negras contra la Italiana: desarrollas igual que las blancas, sin prisas y sin dejar f7 suelto.
+= Sólida
+e4
+e5 > Ocupas el centro.
+Nf3
+Nc6 > Defiendes e5 y desarrollas.
+Bc4
+Bc5 > Tu alfil también apunta al punto débil, f2.
+c3
+Nf6 > Atacas e4 antes de que lleguen a jugar d4 cómodamente.
+d3
+d6 > Defiendes e5 y abres el alfil de c8.
+O-O
+O-O > Rey a salvo.
+Re1
+a6 > Das al alfil la casilla a7 por si lo atacan con d4.
+# centro|Apertura del Centro|w|Fácil|Abres el centro en la jugada 2. La dama sale pronto, así que hay que colocarla bien y enrocar largo.
+= Con la dama en e3
+e4 > Ocupas el centro.
+e5
+d4 > Rompes el centro en la segunda jugada.
+exd4
+Qxd4 > Recuperas el peón, aunque la dama queda expuesta.
+Nc6
+Qe3 > La mejor casilla: defiende e4 y no la molestan.
+Nf6
+Nc3 > Desarrollas y defiendes e4 otra vez.
+Bb4
+Bd2 > Quitas la clavada y dejas libre el enroque largo.
+O-O
+O-O-O > Rey a salvo y torre activa en la columna d.
+= Mejor: pasar a la Escocesa
+e4 > Ocupas el centro.
+e5
+d4 > Rompes el centro.
+exd4
+Nf3 > No recuperes con la dama: desarrolla primero. El peón no se escapa.
+Nc6
+Nxd4 > Recuperas el peón con el caballo y sin perder tiempos.
+Nf6
+Nxc6 > Cambias para doblarle los peones.
+bxc6
+Bd3 > Defiendes e4 y preparas el enroque.
+# contravienesa|Apertura Vienesa|b|Media|Qué hacer con negras contra 2.Cc3. Si juegan f4, respondes en el centro con d5.
+= Contra el gambito vienés
+e4
+e5 > Ocupas el centro.
+Nc3
+Nf6 > Desarrollas y presionas e4.
+f4
+d5 > La clave: no tomes en f4, golpea en el centro.
+fxe5
+Nxe4 > Tu caballo queda muy fuerte en e4.
+Nf3
+Be7 > Preparas el enroque sin problemas.
+d4
+O-O > Rey a salvo y partida igualada.
+# gambitorey|Gambito de Rey|w|Media|Entregas el peón de f para abrir la columna y atacar f7. Ajedrez romántico, muy divertido en partidas rápidas.
+= Aceptado: Kieseritzky
+e4 > Ocupas el centro.
+e5
+f4 > Ofreces un peón para desviar el de e5 y abrir la columna f.
+exf4
+Nf3 > Desarrollas y evitas el jaque de la dama en h4.
+g5
+h4 > Rompes su cadena de peones antes de que la consolide.
+g4
+Ne5 > El caballo se planta en el centro y mira a f7 y g4.
+Nf6
+Bc4 > Segundo atacante sobre f7.
+d5
+exd5 > Recuperas peón y abres líneas.
+Bd6
+d4 > Apoyas el caballo y destapas el alfil contra f4.
+Nh5
+O-O > El rey se pone a salvo y la torre entra por la columna f.
+= Rehusado con Ac5
+e4 > Ocupas el centro.
+e5
+f4 > Ofreces el peón.
+Bc5
+Nf3 > Ojo: tomar en e5 pierde por el jaque de dama en h4. Primero, el caballo.
+d6
+c3 > Preparas d4 para echar a su alfil y ganar el centro.
+Nf6
+d4 > Dos peones en el centro y un tiempo sobre el alfil.
+exd4
+cxd4 > Mantienes el centro fuerte.
+Bb6
+Nc3 > Desarrollas defendiendo e4.
+# cuatrocaballos|Apertura de los Cuatro Caballos|w|Fácil|Todo el mundo desarrolla sus caballos y nadie se mete en líos. Perfecta para jugar sin estudiar teoría.
+= Española de los cuatro caballos
+e4 > Ocupas el centro.
+e5
+Nf3 > Atacas e5.
+Nc6
+Nc3 > Defiendes e4 y desarrollas la segunda pieza.
+Nf6
+Bb5 > Presionas el caballo que protege e5.
+Bb4
+O-O > Rey a salvo.
+O-O
+d3 > Refuerzas e4 y abres paso al alfil.
+d6
+Bg5 > Clavas su caballo contra la dama.
+Bxc3
+bxc3 > Recuperas la pieza. Te quedan los dos alfiles y más centro.
+Qe7
+Re1 > La torre apoya el avance d4.
+= Escocesa de los cuatro caballos
+e4 > Ocupas el centro.
+e5
+Nf3 > Atacas e5.
+Nc6
+Nc3 > Defiendes e4.
+Nf6
+d4 > Abres el centro ahora que estás bien desarrollado.
+exd4
+Nxd4 > Recuperas con el caballo en el centro.
+Bb4
+Nxc6 > Cambias para quitar presión sobre d4.
+bxc6
+Bd3 > Defiendes e4 y preparas el enroque.
+d5
+exd5 > Aligeras el centro.
+cxd5
+O-O > Rey a salvo.
+O-O
+Bg5 > Clavas el caballo que defiende d5.
+# danes|Gambito Danés|w|Fácil|Entregas dos peones para tener dos alfiles apuntando al rey rival. Si no conocen la respuesta, sufren.
+= Aceptado con d5
+e4 > Ocupas el centro.
+e5
+d4 > Lo abres sin esperar.
+exd4
+c3 > Ofreces otro peón a cambio de desarrollo.
+dxc3
+Bc4 > Y el tercero: lo que quieres son líneas abiertas.
+cxb2
+Bxb2 > Tus dos alfiles barren el tablero.
+d5
+Bxd5 > Es la mejor defensa: te devuelven material para frenar el ataque.
+Nf6
+Bxf7+ > Sacas al rey de la defensa de la dama.
+Kxf7
+Qxd8 > Ganas la dama, pero ellos recuperan la tuya enseguida.
+Bb4+
+Qd2 > Tapas el jaque con la dama: es la forma de no perder material.
+Bxd2+
+Nxd2 > Quedáis en un final igualado, con tus piezas más sueltas.
+# catalana|Apertura Catalana|w|Difícil|Combina el Gambito de Dama con un alfil en g2 que presiona toda la diagonal. Fina y muy sólida.
+= Abierta
+d4 > Ocupas el centro.
+Nf6
+c4 > Ganas espacio y controlas d5.
+e6
+g3 > La idea de la apertura: el alfil irá a g2.
+d5
+Bg2 > Presionas d5 desde lejos.
+Be7
+Nf3 > Desarrollas y defiendes d4.
+O-O
+O-O > Rey a salvo antes de recuperar nada.
+dxc4
+Qc2 > Vas a por el peón de c4 sin prisa.
+a6
+Qxc4 > Recuperas el peón.
+b5
+Qc2 > Retiras la dama a una casilla segura, mirando e4.
+Bb7
+Bd2 > Preparas Aa5 para molestar c7.
+# colle|Sistema Colle|w|Fácil|Siempre la misma formación: peones en d4, e3 y c3, y luego e4. Fácil de recordar y con ataque sobre h7.
+= Formación básica
+d4 > Ocupas el centro.
+d5
+Nf3 > Desarrollas y vigilas e5.
+Nf6
+e3 > Abres paso al alfil de rey.
+e6
+Bd3 > El alfil apunta a h7.
+c5
+c3 > Sostienes d4.
+Nc6
+Nbd2 > Apoyas el avance e4.
+Bd6
+O-O > Rey a salvo.
+O-O
+dxc5 > Cambias justo antes de abrir el centro.
+Bxc5
+e4 > El golpe que buscabas: todas tus piezas despiertan.
+# trompowsky|Ataque Trompowsky|w|Media|Sacas el alfil en la jugada 2 y rompes los planes de quien juega siempre lo mismo contra d4.
+= Con d5
+d4 > Ocupas el centro.
+Nf6
+Bg5 > Molestas al caballo desde el principio.
+d5
+Bxf6 > Doblas sus peones.
+exf6
+e3 > Abres paso al otro alfil.
+Bd6
+c4 > Atacas el centro, que ahora es más débil.
+dxc4
+Bxc4 > Recuperas desarrollando.
+O-O
+Nc3 > Miras a d5, la casilla que ya no pueden defender con un peón.
+= Con Ce4
+d4 > Ocupas el centro.
+Nf6
+Bg5 > Molestas al caballo.
+Ne4
+Bf4 > Retiras el alfil a buena casilla. El caballo de e4 tendrá que moverse otra vez.
+d5
+e3 > Montas una formación sólida, como en el Sistema Londres.
+c5
+Bd3 > Atacas el caballo de e4.
+Nf6
+c3 > Sostienes d4.
+Nc6
+Nd2 > Has llegado a un Londres con un tiempo de ventaja.
+# blackmar|Gambito Blackmar-Diemer|w|Media|Das un peón contra d5 para abrir líneas hacia el rey. El motor prefiere a las negras, pero en rápidas da mucho juego.
+= Con g6
+d4 > Ocupas el centro.
+d5
+e4 > Ofreces el peón central.
+dxe4
+Nc3 > Atacas e4 y desarrollas.
+Nf6
+f3 > La idea: abrir la columna f para la torre.
+exf3
+Nxf3 > Recuperas con desarrollo, no con material.
+g6
+Bc4 > Apuntas a f7.
+Bg7
+O-O > La torre ya mira a f7.
+O-O
+Qe1 > La dama irá a h4 para atacar al rey.
+# inglesa|Apertura Inglesa|w|Media|Controlas el centro desde el lado, con c4. Flexible y sin líneas forzadas.
+= Contra e5
+c4 > Controlas d5 sin ocupar el centro todavía.
+e5
+Nc3 > Segundo control sobre d5.
+Nf6
+Nf3 > Atacas e5.
+Nc6
+g3 > El alfil irá a la gran diagonal.
+d5
+cxd5 > Cambias un peón lateral por uno central.
+Nxd5
+Bg2 > Presionas d5 y toda la diagonal.
+Nb6
+O-O > Rey a salvo.
+Be7
+d3 > Es como una Siciliana con los colores cambiados y una jugada de más.
+= Simétrica
+c4 > Controlas d5.
+c5
+Nf3 > Preparas d4 por si hace falta.
+Nf6
+Nc3 > Más control sobre d5.
+Nc6
+g3 > Buscas la gran diagonal.
+d5
+cxd5 > Abres la diagonal del alfil.
+Nxd5
+Bg2 > Presionas el caballo de d5.
+Nc7
+O-O > Rey a salvo.
+e5
+d3 > Contienes su centro y preparas presionarlo con las piezas.
+# reti|Apertura Réti|w|Media|Empiezas con Cf3 y dejas que el rival ocupe el centro para atacarlo desde los lados.
+= Doble fianchetto
+Nf3 > Controlas e5 y d4 sin decir aún tu plan.
+d5
+c4 > Atacas su peón central desde el lado.
+e6
+g3 > Preparas el alfil en la gran diagonal.
+Nf6
+Bg2 > Mira a d5 y más allá.
+Be7
+O-O > Rey a salvo.
+O-O
+b3 > El otro alfil también irá a una gran diagonal.
+c5
+Bb2 > Tus dos alfiles controlan el centro desde lejos.
+Nc6
+e3 > Sólido y listo para d4 cuando convenga.
+# indioataque|Ataque Indio de Rey|w|Fácil|Una sola formación que sirve contra casi todo: caballo en f3, alfil en g2, enroque y e4.
+= Contra la formación francesa
+e4 > Ocupas el centro.
+e6
+d3 > Evitas la teoría de la Francesa.
+d5
+Nd2 > Defiendes e4 sin permitir el cambio de damas.
+Nf6
+Ngf3 > Desarrollas el otro caballo.
+c5
+g3 > El alfil irá a g2.
+Nc6
+Bg2 > Refuerzas e4.
+Be7
+O-O > Rey a salvo.
+O-O
+Re1 > Preparas el avance e5.
+b5
+e5 > Ganas espacio en el lado de su rey.
+Nd7
+Nf1 > El caballo viaja hacia g4 para atacar.
+# bird|Apertura Bird|w|Media|Empiezas con f4 para controlar e5. Poco vista, así que el rival tendrá que pensar solo.
+= Formación clásica
+f4 > Controlas e5 con el peón de f.
+d5
+Nf3 > Segundo control de e5.
+Nf6
+e3 > Abres paso al alfil.
+g6
+Be2 > Preparas el enroque.
+Bg7
+O-O > Rey a salvo: con el peón en f4 conviene hacerlo pronto.
+O-O
+d3 > Preparas e4.
+c5
+Qe1 > La dama puede ir a h4 y apoya e4.
+# antisiciliana|Defensa Siciliana|w|Media|Qué hacer con blancas contra 1…c5. Tres caminos: la abierta, la tranquila y el gambito.
+= Abierta contra la Najdorf
+e4 > Ocupas el centro.
+c5
+Nf3 > Preparas d4.
+d6
+d4 > Abres el juego: tendrás más espacio.
+cxd4
+Nxd4 > Caballo centralizado.
+Nf6
+Nc3 > Defiendes e4.
+a6
+Be3 > Preparas Dd2 y el enroque largo.
+e5
+Nb3 > Retiras el caballo a casilla segura.
+Be6
+f3 > Aseguras e4 y preparas g4.
+Be7
+Qd2 > Dama y alfil en fila, listos para enrocar.
+O-O
+O-O-O > Enroques opuestos: ahora toca lanzar los peones de g y h.
+= Alapin, con c3
+e4 > Ocupas el centro.
+c5
+c3 > Quieres d4 y recuperar con peón. Evitas casi toda la teoría.
+d5
+exd5 > Haces salir a la dama.
+Qxd5
+d4 > Centro fuerte. No hay caballo en c3 que la ataque, pero ganas espacio.
+Nf6
+Nf3 > Desarrollas.
+e6
+Bd3 > Apuntas a h7.
+Nc6
+O-O > Rey a salvo.
+= Gambito Smith-Morra
+e4 > Ocupas el centro.
+c5
+d4 > Lo abres de inmediato.
+cxd4
+c3 > Ofreces un peón a cambio de desarrollo rápido.
+dxc3
+Nxc3 > Ya tienes una pieza fuera y líneas abiertas.
+Nc6
+Nf3 > Desarrollas.
+d6
+Bc4 > Apuntas a f7.
+e6
+O-O > Rey a salvo.
+Nf6
+Qe2 > Dejas libre d1 para la torre.
+Be7
+Rd1 > La torre presiona d6 y la dama en d8.
+# anticaro|Defensa Caro-Kann|w|Media|Qué hacer con blancas contra 1…c6. Ganas espacio con e5 o simplificas con el cambio.
+= Variante del avance
+e4 > Ocupas el centro.
+c6
+d4 > Dos peones en el centro.
+d5
+e5 > Ganas espacio y quitas f6 a su caballo.
+Bf5
+Nf3 > Desarrollo sencillo.
+e6
+Be2 > Preparas el enroque.
+Nd7
+O-O > Rey a salvo.
+Ne7
+Nbd2 > El caballo irá a b3 para frenar c5.
+h6
+Nb3 > Controlas c5, su ruptura natural.
+= Variante del cambio
+e4 > Ocupas el centro.
+c6
+d4 > Dos peones en el centro.
+d5
+exd5 > Simplificas la estructura.
+cxd5
+Bd3 > Impides que su alfil salga a f5.
+Nc6
+c3 > Sostienes d4.
+Nf6
+Bf4 > Buena diagonal para el alfil.
+Bg4
+Qb3 > Atacas b7, que el alfil ha dejado sin defensa.
+Qd7
+Nd2 > Preparas el otro caballo sin que te lo claven.
+e6
+Ngf3 > Todo desarrollado y listo para enrocar.
+# antifrancesa|Defensa Francesa|w|Media|Qué hacer con blancas contra 1…e6. Avanzas a e5, ganas espacio y encierras su alfil.
+= Variante del avance
+e4 > Ocupas el centro.
+e6
+d4 > Dos peones en el centro.
+d5
+e5 > Ganas espacio y encierras el alfil de c8.
+c5
+c3 > Sostienes d4, la base de tu cadena.
+Nc6
+Nf3 > Otra defensa de d4.
+Qb6
+a3 > Preparas b4 para ganar espacio en el flanco de dama.
+c4
+Nbd2 > Vas a presionar c4.
+Na5
+Be2 > Desarrollas y preparas el enroque.
+# antiindiarey|Defensa India de Rey|w|Media|Qué hacer con blancas contra la India de Rey. Ocupas todo el centro y luego atacas por el flanco de dama.
+= Clásica, Mar del Plata
+d4 > Ocupas el centro.
+Nf6
+c4 > Ganas espacio.
+g6
+Nc3 > Preparas e4.
+Bg7
+e4 > Centro completo.
+d6
+Nf3 > Desarrollas.
+O-O
+Be2 > Preparas el enroque.
+e5
+O-O > No tomes en e5: el rey a salvo es más importante.
+Nc6
+d5 > Cierras el centro y ganas un tiempo.
+Ne7
+Ne1 > El caballo irá a d3 para apoyar c5, tu ruptura.
+Nd7
+Be3 > El alfil apunta al flanco de dama, donde vas a atacar.
+f5
+f3 > Refuerzas e4 antes de que lleguen sus peones.
+# espanolanegra|Apertura Española|b|Media|Qué hacer con negras contra la Española. La Berlinesa cambia damas pronto; la Morphy mantiene la tensión.
+= Berlinesa
+e4
+e5 > Tu parte del centro.
+Nf3
+Nc6 > Defiendes e5.
+Bb5
+Nf6 > Contraatacas e4 en vez de defenderte.
+O-O
+Nxe4 > Tomas el peón: lo recuperarán, pero te simplifica la vida.
+d4
+Nd6 > Vuelves atacando el alfil de b5.
+Bxc6
+dxc6 > Tomas hacia el centro y abres la diagonal del alfil.
+dxe5
+Nf5 > El caballo queda muy bien aquí.
+Qxd8+
+Kxd8 > Pierdes el enroque, pero sin damas tu rey está seguro y tienes los dos alfiles.
+= Morphy cerrada
+e4
+e5 > Tu parte del centro.
+Nf3
+Nc6 > Defiendes e5.
+Bb5
+a6 > Preguntas al alfil qué quiere hacer.
+Ba4
+Nf6 > Desarrollas y atacas e4.
+O-O
+Be7 > Preparas el enroque.
+Re1
+b5 > Ahora sí amenazaban e5: echas al alfil.
+Bb3
+d6 > Aseguras e5 y abres paso al alfil de dama.
+c3
+O-O > Rey a salvo.
+h3
+Na5 > Atacas el alfil de b3 y dejas libre el peón de c.
+Bc2
+c5 > Ganas espacio en el flanco de dama.
+# contraescocesa|Apertura Escocesa|b|Media|Qué hacer con negras contra la Escocesa. Presionas el caballo de d4 con todo lo que tienes.
+= Con Ac5
+e4
+e5 > Tu parte del centro.
+Nf3
+Nc6 > Defiendes e5.
+d4
+exd4 > Tomas: mantener la tensión te deja peor.
+Nxd4
+Bc5 > Atacas el caballo de d4.
+Be3
+Qf6 > Tercera pieza sobre d4, y miras a f2.
+c3
+Nge7 > Desarrollas sin tapar la dama.
+Bc4
+Ne5 > Molestas al alfil y ganas tiempo.
+# contragambitorey|Gambito de Rey|b|Media|Qué hacer con negras contra 2.f4. Tomas el peón y abres el centro con d5 antes de que empiece el ataque.
+= Defensa moderna
+e4
+e5 > Tu parte del centro.
+f4
+exf4 > Aceptas el peón.
+Nf3
+d5 > Abres el centro enseguida: el rey blanco está más expuesto que el tuyo.
+exd5
+Nf6 > Desarrollas en vez de recuperar con la dama.
+Bc4
+Nxd5 > Recuperas el peón con el caballo en el centro.
+O-O
+Be7 > Preparas el enroque.
+Bxd5
+Qxd5 > Recuperas la pieza.
+Nc3
+Qd8 > Te retiras sin perder más tiempo. Tienes los dos alfiles.
+d4
+O-O > Rey a salvo y partida igualada.
+# petrov|Defensa Petrov|b|Fácil|En vez de defender e5, atacas e4. Simétrica, sólida y con pocas sorpresas.
+= Línea principal
+e4
+e5 > Tu parte del centro.
+Nf3
+Nf6 > Contraatacas e4.
+Nxe5
+d6 > Muy importante: primero echa al caballo. Si tomas ya en e4, De2 te crea problemas.
+Nf3
+Nxe4 > Ahora sí recuperas el peón.
+d4
+d5 > Das apoyo a tu caballo.
+Bd3
+Nc6 > Desarrollas y miras a d4.
+O-O
+Be7 > Preparas el enroque.
+c4
+Nb4 > Atacas el alfil de d3.
+Be2
+O-O > Rey a salvo y juego igualado.
+# philidor|Defensa Philidor|b|Fácil|Defiendes e5 con d6. Un poco estrecha, pero muy firme y fácil de recordar.
+= Hanham
+e4
+e5 > Tu parte del centro.
+Nf3
+d6 > Defiendes e5 con un peón.
+d4
+Nf6 > Atacas e4 en vez de cambiar.
+Nc3
+Nbd7 > Refuerzas e5.
+Bc4
+Be7 > Tapas la diagonal hacia f7 y preparas el enroque.
+O-O
+O-O > Rey a salvo.
+a4
+c6 > Das aire a la dama y preparas b5 o d5.
+Re1
+b6 > El alfil irá a b7 a presionar e4.
+# alekhine|Defensa Alekhine|b|Media|Provocas a sus peones para que avancen y luego los atacas. Ideal para sorprender.
+= Moderna con Ag4
+e4
+Nf6 > Atacas e4 y le invitas a avanzar.
+e5
+Nd5 > El caballo se queda en el centro.
+d4
+d6 > Empiezas a minar su cadena de peones.
+Nf3
+Bg4 > Clavas al defensor del centro.
+Be2
+e6 > Abres paso al otro alfil.
+O-O
+Be7 > Preparas el enroque.
+c4
+Nb6 > Te retiras mirando a c4.
+Nc3
+O-O > Todo listo para presionar d4.
+# pirc|Defensa Pirc|b|Media|Dejas el centro a las blancas y luego lo golpeas con e5 o c5. Flexible y peleona.
+= Clásica
+e4
+d6 > Controlas e5.
+d4
+Nf6 > Atacas e4 para que lo defiendan.
+Nc3
+g6 > Tu alfil irá a la gran diagonal.
+Nf3
+Bg7 > Presionas d4 desde lejos.
+Be2
+O-O > Rey a salvo.
+O-O
+Bg4 > Quieres cambiar el caballo que defiende d4.
+Be3
+Nc6 > Más presión sobre d4.
+Qd2
+e5 > El golpe central que buscabas.
+= Contra el ataque austriaco
+e4
+d6 > Controlas e5.
+d4
+Nf6 > Atacas e4.
+Nc3
+g6 > Preparas el alfil.
+f4
+Bg7 > Aunque asuste, sigue con tu plan.
+Nf3
+O-O > Rey a salvo antes de romper.
+Bd3
+Na6 > El caballo apoyará c5.
+O-O
+c5 > Atacas la base de su gran centro.
+d5
+Rb8 > Preparas b5 para ganar espacio.
+# moderna|Defensa Moderna|b|Media|Parecida a la Pirc, pero sin mostrar el caballo tan pronto. Sirve contra casi todo.
+= Con a6 y b5
+e4
+g6 > El alfil irá a g7.
+d4
+Bg7 > Presionas d4.
+Nc3
+d6 > Controlas e5.
+Be3
+a6 > Preparas ganar espacio en el flanco de dama.
+Qd2
+b5 > Amenazas avanzar y echar al caballo.
+f3
+Nd7 > Apoyas c5.
+O-O-O
+Bb7 > Todas tus piezas miran al centro, y tu rey aún no ha dicho dónde irá.
+# gdrehusado|Gambito de Dama|b|Media|Qué hacer con negras contra 2.c4. Rehusado, para jugar sólido; aceptado, para piezas activas.
+= Rehusado: Tartakower
+d4
+d5 > Tu parte del centro.
+c4
+e6 > Defiendes d5 con un peón.
+Nc3
+Nf6 > Desarrollas y refuerzas d5.
+Bg5
+Be7 > Deshaces la clavada.
+e3
+O-O > Rey a salvo.
+Nf3
+h6 > Preguntas al alfil.
+Bh4
+b6 > Resuelves tu alfil malo llevándolo a b7.
+cxd5
+Nxd5 > Cambias piezas: con menos espacio te conviene.
+Bxe7
+Qxe7 > Recuperas desarrollando.
+Nxd5
+exd5 > La diagonal de c8 queda abierta para tu alfil.
+= Aceptado
+d4
+d5 > Tu parte del centro.
+c4
+dxc4 > Tomas: lo recuperarán, pero ganas tiempo.
+Nf3
+Nf6 > Impides e4.
+e3
+e6 > No intentes defender c4: desarrolla.
+Bxc4
+c5 > Atacas d4.
+O-O
+a6 > Preparas b5 con ganancia de tiempo.
+Qe2
+b5 > Echas al alfil.
+Bb3
+Bb7 > Tu alfil domina la gran diagonal.
+# semieslava|Defensa Semieslava|b|Difícil|Mezcla de Eslava y Gambito rehusado. Firme como una roca y con golpes tácticos.
+= Merano
+d4
+d5 > Tu parte del centro.
+c4
+c6 > Defiendes d5.
+Nf3
+Nf6 > Desarrollas.
+Nc3
+e6 > Refuerzas el centro.
+e3
+Nbd7 > Preparas romper en e5 o c5.
+Bd3
+dxc4 > Tomas cuando el alfil ya se ha movido: pierde un tiempo.
+Bxc4
+b5 > Ganas espacio atacando el alfil.
+Bd3
+Bb7 > Miras a e4 por la gran diagonal.
+O-O
+a6 > Defiendes b5 y preparas c5.
+# contralondres|Sistema Londres|b|Fácil|Qué hacer con negras contra el Londres. Atacas d4 pronto y cambias su alfil bueno.
+= Con c5 y Ad6
+d4
+d5 > Tu parte del centro.
+Bf4
+Nf6 > Desarrollas.
+e3
+c5 > Atacas d4 antes de que se instalen.
+c3
+Nc6 > Más presión sobre d4.
+Nd2
+e6 > Abres paso a tu alfil.
+Ngf3
+Bd6 > Ofreces cambiar su mejor pieza.
+Bg3
+O-O > Rey a salvo.
+Bd3
+b6 > El otro alfil irá a b7 y controlarás e4.
+# nimzoindia|Defensa Nimzoindia|b|Media|Clavas el caballo de c3 para que no puedan jugar e4. Una de las defensas más respetadas contra d4.
+= Rubinstein, con e3
+d4
+Nf6 > Controlas e4.
+c4
+e6 > Preparas la clavada.
+Nc3
+Bb4 > Clavas el caballo que apoya e4.
+e3
+O-O > Rey a salvo.
+Bd3
+d5 > Ocupas el centro.
+Nf3
+c5 > Atacas d4.
+O-O
+Nc6 > Más presión sobre d4.
+a3
+Bxc3 > Cambias para dejarles peones doblados.
+bxc3
+dxc4 > Abres el juego antes de que avancen.
+Bxc4
+Qc7 > Atacas indirectamente el alfil de c4 y preparas e5.
+= Con Dc2
+d4
+Nf6 > Controlas e4.
+c4
+e6 > Preparas la clavada.
+Nc3
+Bb4 > Clavas el caballo.
+Qc2
+O-O > Rey a salvo.
+a3
+Bxc3+ > Das el alfil por el caballo para dominar e4.
+Qxc3
+b6 > El alfil irá a b7, a vigilar e4.
+Bg5
+Bb7 > Control total de e4.
+e3
+d6 > Preparas Cbd7 y una posición sin debilidades.
+# indiadama|Defensa India de Dama|b|Media|Alfil en b7 y control de e4. Si no te dejan jugar la Nimzoindia, esta es su compañera.
+= Clásica
+d4
+Nf6 > Controlas e4.
+c4
+e6 > Abres paso al alfil.
+Nf3
+b6 > Preparas el alfil en la gran diagonal.
+g3
+Bb7 > Te disputas la diagonal.
+Bg2
+Be7 > Preparas el enroque.
+O-O
+O-O > Rey a salvo.
+Nc3
+Ne4 > Ocupas tu casilla clave.
+Qc2
+Nxc3 > Cambias piezas: tienes menos espacio.
+Qxc3
+c5 > Atacas d4.
+# grunfeld|Defensa Grünfeld|b|Difícil|Les regalas un centro enorme y luego lo bombardeas. Activa y muy teórica.
+= Variante del cambio
+d4
+Nf6 > Controlas e4.
+c4
+g6 > Preparas el alfil.
+Nc3
+d5 > La idea Grünfeld: atacas el centro enseguida.
+cxd5
+Nxd5 > Recuperas.
+e4
+Nxc3 > Cambias para que tengan que defender el centro.
+bxc3
+Bg7 > Apuntas a d4.
+Bc4
+c5 > Segundo atacante sobre d4.
+Ne2
+Nc6 > Tercero.
+Be3
+O-O > Rey a salvo.
+O-O
+Bg4 > Molestas al caballo que defiende d4.
+f3
+Na5 > Atacas el alfil de c4 y ganas tiempo.
+# benoni|Defensa Benoni|b|Difícil|Rompes la simetría con c5. Cedes espacio a cambio de juego en el flanco de dama.
+= Benoni moderna
+d4
+Nf6 > Controlas e4.
+c4
+c5 > Invitas al peón a avanzar.
+d5
+e6 > Atacas la punta de su cadena.
+Nc3
+exd5 > Abres la columna e.
+cxd5
+d6 > Frenas el avance a d6.
+e4
+g6 > Tu alfil será el rey de la diagonal.
+Nf3
+Bg7 > Sin peón en d4, el alfil manda.
+Be2
+O-O > Rey a salvo.
+O-O
+Re8 > Presionas e4.
+Nd2
+Na6 > El caballo irá a c7 para apoyar b5.
+# benko|Gambito Benko|b|Media|Das un peón para abrir las columnas a y b. La presión dura toda la partida.
+= Aceptado
+d4
+Nf6 > Controlas e4.
+c4
+c5 > Provocas el avance.
+d5
+b5 > Ofreces el peón.
+cxb5
+a6 > Insistes: quieres columnas abiertas.
+bxa6
+g6 > No tengas prisa en recuperar.
+Nc3
+Bxa6 > Tu alfil impide que enroquen cómodos.
+e4
+Bxf1 > Les quitas el enroque.
+Kxf1
+d6 > Frenas e5.
+Nf3
+Bg7 > La gran diagonal apunta a b2.
+g3
+O-O > Rey a salvo.
+Kg2
+Nbd7 > Ahora las torres irán a a8 y b8 a presionar.
+# holandesa|Defensa Holandesa|b|Media|Luchas por e4 con f5 desde la primera jugada. Para quien quiere atacar al rey también con negras.
+= Leningrado
+d4
+f5 > Controlas e4 y ganas espacio en el flanco de rey.
+g3
+Nf6 > Más control de e4.
+Bg2
+g6 > Tu alfil irá a g7.
+Nf3
+Bg7 > Gran diagonal.
+O-O
+O-O > Rey a salvo.
+c4
+d6 > Preparas e5.
+Nc3
+Qe8 > La dama apoya e5 y puede ir a f7 o h5.
+= Muro de piedra
+d4
+f5 > Controlas e4.
+g3
+Nf6 > Más control de e4.
+Bg2
+e6 > Preparas la muralla.
+Nf3
+d5 > Con c6, d5, e6 y f5 tienes el muro.
+O-O
+Bd6 > El alfil apunta a su rey.
+c4
+c6 > Muro terminado.
+b3
+Qe7 > Impides Aa3, que cambiaría tu alfil bueno.
+# contrainglesa|Apertura Inglesa|b|Fácil|Qué hacer con negras contra 1.c4. Una Siciliana al revés: ocupas el centro y sacas las piezas.
+= Con e5 y d5
+c4
+e5 > Ocupas el centro que te dejan.
+Nc3
+Nf6 > Preparas d5.
+g3
+d5 > Abres el centro.
+cxd5
+Nxd5 > Caballo centralizado.
+Bg2
+Nb6 > Quitas el caballo de la diagonal del alfil.
+Nf3
+Nc6 > Defiendes e5.
+O-O
+Be7 > Preparas el enroque.
+d3
+O-O > Rey a salvo y buen centro.

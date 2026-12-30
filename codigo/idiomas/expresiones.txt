@@ -1,0 +1,115 @@
+Main Line¦Ligne principale¦Hauptvariante¦主变¦الخط الرئيسي
+Closed¦Fermée¦Geschlossen¦封闭¦المغلقة
+Open¦Ouverte¦Offen¦开放¦المفتوحة
+Accepted¦accepté¦angenommen¦接受¦المقبول
+Declined¦refusé¦abgelehnt¦拒弃¦المرفوض
+Traditional¦Traditionnelle¦Traditionell¦传统¦التقليدية
+Normal¦Normale¦Normal¦常规¦العادية
+Classical¦Classique¦Klassisch¦古典¦الكلاسيكية
+Exchange¦Échange¦Abtausch¦兑换¦التبادل
+Advance¦Avance¦Vorstoß¦推进¦التقدم
+Symmetrical¦Symétrique¦Symmetrisch¦对称¦المتناظرة
+Central¦Centrale¦Zentral¦中心¦المركزية
+Fianchetto¦Fianchetto¦Fianchetto¦侧翼出象¦الفيانكيتو
+Accelerated Dragon¦Dragon accéléré¦Beschleunigter Drache¦加速龙式¦التنين المتسارع
+Hyperaccelerated Dragon¦Dragon hyper-accéléré¦Hyperbeschleunigter Drache¦超加速龙式¦التنين فائق التسارع
+Maróczy Bind¦Étau de Maróczy¦Maróczy-Aufbau¦马罗奇钳制¦قبضة ماروتسي
+Maróczy Bind Formation¦Étau de Maróczy¦Maróczy-Aufbau¦马罗奇钳制¦قبضة ماروتسي
+Berlin Wall¦Mur de Berlin¦Berliner Mauer¦柏林墙¦جدار برلين
+Early Deviations¦Déviations précoces¦Frühe Abweichungen¦早期偏离¦انحرافات مبكرة
+Early Divergences¦Déviations précoces¦Frühe Abweichungen¦早期偏离¦انحرافات مبكرة
+Double Fianchetto¦Double fianchetto¦Doppelfianchetto¦双侧翼出象¦فيانكيتو مزدوج
+Immediate Fianchetto¦Fianchetto immédiat¦Sofortiges Fianchetto¦立即侧翼出象¦فيانكيتو فوري
+Delayed Fianchetto¦Fianchetto différé¦Verzögertes Fianchetto¦延迟侧翼出象¦فيانكيتو مؤجل
+Deferred Fianchetto¦Fianchetto différé¦Verzögertes Fianchetto¦延迟侧翼出象¦فيانكيتو مؤجل
+Kingside Fianchetto¦Fianchetto roi¦Königsfianchetto¦王翼侧翼出象¦فيانكيتو جناح الملك
+Classical Fianchetto¦Fianchetto classique¦Klassisches Fianchetto¦古典侧翼出象¦فيانكيتو كلاسيكي
+Two Knights¦Deux cavaliers¦Zweispringer¦双马¦الحصانان
+Three Knights¦Trois cavaliers¦Dreispringer¦三马¦الأحصنة الثلاثة
+Stonewall¦Stonewall¦Stonewall¦石墙¦الجدار الحجري
+Hedgehog¦Hérisson¦Igel¦刺猬¦القنفذ
+Fool's Mate¦Mat du sot¦Narrenmatt¦愚人杀¦مات الأحمق
+Old Sicilian¦Sicilienne ancienne¦Altsizilianisch¦古西西里¦الصقلي القديم
+Modern Variations¦Variantes modernes¦Moderne Varianten¦现代变例¦تفريعات حديثة
+Rare Defenses¦Défenses rares¦Seltene Verteidigungen¦少见防御¦دفاعات نادرة
+Standard Development¦Développement standard¦Normale Entwicklung¦常规出子¦تطوير قياسي
+Reversed Sicilian¦Sicilienne inversée¦Umgekehrter Sizilianer¦反向西西里¦صقلي معكوس
+Reversed Closed Sicilian¦Sicilienne fermée inversée¦Umgekehrter geschlossener Sizilianer¦反向封闭西西里¦صقلي مغلق معكوس
+Reversed Dragon¦Dragon inversé¦Umgekehrter Drache¦反向龙式¦تنين معكوس
+Reversed Spanish¦Espagnole inversée¦Umgekehrtes Spanisch¦反向西班牙¦إسباني معكوس
+Reversed French¦Française inversée¦Umgekehrtes Französisch¦反向法兰西¦فرنسي معكوس
+Reversed Scandinavian¦Scandinave inversée¦Umgekehrtes Skandinavisch¦反向斯堪的纳维亚¦إسكندنافي معكوس
+Reversed Alekhine¦Alekhine inversée¦Umgekehrter Aljechin¦反向阿廖欣¦أليخين معكوس
+Reversed Grünfeld¦Grünfeld inversée¦Umgekehrter Grünfeld¦反向格林菲尔德¦غرونفيلد معكوس
+Reversed Tarrasch¦Tarrasch inversée¦Umgekehrter Tarrasch¦反向塔拉什¦تاراش معكوس
+Reversed Nimzowitsch¦Nimzowitsch inversée¦Umgekehrter Nimzowitsch¦反向尼姆佐维奇¦نيمزوفيتش معكوس
+Reversed Rat¦Rat inversé¦Umgekehrte Ratte¦反向鼠式¦الفأر المعكوس
+Reversed Brooklyn¦Brooklyn inversée¦Umgekehrter Brooklyn¦反向布鲁克林¦بروكلين معكوس
+King's Gambit Reversed¦Gambit roi inversé¦Umgekehrtes Königsgambit¦反向王翼弃兵¦غامبيت الملك المعكوس
+Botvinnik System Reversed¦Système Botvinnik inversé¦Umgekehrtes Botwinnik-System¦反向博特温尼克体系¦نظام بوتفينيك المعكوس
+Old Benoni¦Benoni ancienne¦Alt-Benoni¦古别诺尼¦بينوني القديم
+Czech Benoni¦Benoni tchèque¦Tschechischer Benoni¦捷克别诺尼¦بينوني التشيكي
+Modern Benoni¦Benoni moderne¦Moderner Benoni¦现代别诺尼¦بينوني الحديث
+Orthodox Defense¦Défense orthodoxe¦Orthodoxe Verteidigung¦正统防御¦الدفاع الأرثوذكسي
+Bishop Sacrifice¦Sacrifice de fou¦Läuferopfer¦弃象¦تضحية بالفيل
+Full Symmetry¦Symétrie totale¦Volle Symmetrie¦完全对称¦تناظر تام
+Endgame Offer¦Proposition de finale¦Endspielangebot¦提议残局¦عرض النهاية
+Vienna Gambit¦Gambit viennois¦Wiener Gambit¦维也纳弃兵¦غامبيت فيينا
+Evans Gambit¦Gambit Evans¦Evans-Gambit¦埃文斯弃兵¦غامبيت إيفانز
+Giuoco Pianissimo¦Giuoco Pianissimo¦Giuoco Pianissimo¦极慢意大利开局¦Giuoco Pianissimo
+Queen's Gambit Declined¦Gambit dame refusé¦Abgelehntes Damengambit¦拒后翼弃兵¦غامبيت الوزير المرفوض
+Queen's Gambit Accepted¦Gambit dame accepté¦Angenommenes Damengambit¦接受后翼弃兵¦غامبيت الوزير المقبول
+King's Gambit Accepted¦Gambit roi accepté¦Angenommenes Königsgambit¦接受王翼弃兵¦غامبيت الملك المقبول
+King's Gambit Declined¦Gambit roi refusé¦Abgelehntes Königsgambit¦拒王翼弃兵¦غامبيت الملك المرفوض
+Benko Gambit Accepted¦Gambit Benko accepté¦Angenommenes Wolga-Gambit¦接受别恩科弃兵¦غامبيت بنكو المقبول
+Benko Gambit Declined¦Gambit Benko refusé¦Abgelehntes Wolga-Gambit¦拒别恩科弃兵¦غامبيت بنكو المرفوض
+Blackmar-Diemer Gambit Accepted¦Gambit Blackmar-Diemer accepté¦Angenommenes Blackmar-Diemer-Gambit¦接受布莱克马-迪默弃兵¦غامبيت بلاكمار-ديمر المقبول
+Blackmar-Diemer Gambit Declined¦Gambit Blackmar-Diemer refusé¦Abgelehntes Blackmar-Diemer-Gambit¦拒布莱克马-迪默弃兵¦غامبيت بلاكمار-ديمر المرفوض
+Englund Gambit Declined¦Gambit Englund refusé¦Abgelehntes Englund-Gambit¦拒恩格伦弃兵¦غامبيت إنغلوند المرفوض
+Danish Gambit Accepted¦Gambit danois accepté¦Angenommenes Nordisches Gambit¦接受丹麦弃兵¦الغامبيت الدنماركي المقبول
+Danish Gambit Declined¦Gambit danois refusé¦Abgelehntes Nordisches Gambit¦拒丹麦弃兵¦الغامبيت الدنماركي المرفوض
+Center Game Accepted¦Partie du centre acceptée¦Angenommenes Mittelgambit¦接受中心开局¦افتتاح الوسط المقبول
+Blumenfeld Countergambit Accepted¦Contre-gambit Blumenfeld accepté¦Angenommenes Blumenfeld-Gegengambit¦接受布鲁门菲尔德反弃兵¦غامبيت بلومنفلد المضاد المقبول
+Van Geet Opening¦Ouverture Van Geet¦Van-Geet-Eröffnung¦范海特开局¦افتتاح فان خيت
+Pterodactyl Defense¦Défense du ptérodactyle¦Pterodaktylus-Verteidigung¦翼龙防御¦دفاع التيروداكتيل
+Latvian Gambit¦Gambit letton¦Lettisches Gambit¦拉脱维亚弃兵¦الغامبيت اللاتفي
+Neo-Grünfeld Defense¦Défense néo-Grünfeld¦Neo-Grünfeld-Verteidigung¦新格林菲尔德防御¦دفاع نيو-غرونفيلد
+Grob Opening¦Ouverture Grob¦Grobs Angriff¦格罗布开局¦افتتاح غروب
+Hungarian Opening¦Ouverture hongroise¦Ungarische Eröffnung¦匈牙利开局¦الافتتاح المجري
+Nimzo-Larsen Attack¦Attaque Nimzo-Larsen¦Nimzowitsch-Larsen-Angriff¦尼姆佐-拉尔森进攻¦هجوم نيمزو-لارسن
+Vienna Gambit, with Max Lange Defense¦Gambit viennois, défense Max Lange¦Wiener Gambit, Max-Lange-Verteidigung¦维也纳弃兵，马克斯·朗格防御¦غامبيت فيينا، دفاع ماكس لانغه
+Old Indian Defense¦Défense vieille-indienne¦Altindische Verteidigung¦古印度防御¦الدفاع الهندي القديم
+Rat Defense¦Défense du rat¦Ratten-Verteidigung¦鼠式防御¦دفاع الفأر
+Lion Defense¦Défense du lion¦Löwen-Verteidigung¦狮式防御¦دفاع الأسد
+Elephant Gambit¦Gambit éléphant¦Mittelgambit im Nachzuge¦大象弃兵¦غامبيت الفيل الضخم
+English Defense¦Défense anglaise¦Englische Verteidigung¦英国防御¦الدفاع الإنجليزي
+King's Knight Opening¦Ouverture du cavalier roi¦Königsspringerspiel¦王翼马开局¦افتتاح حصان الملك
+Formation¦Formation irrégulière¦Unregelmäßiger Aufbau¦不规则阵型¦تشكيل غير منتظم
+Kangaroo Defense¦Défense kangourou¦Känguru-Verteidigung¦袋鼠防御¦دفاع الكنغر
+Hippopotamus Defense¦Défense hippopotame¦Nilpferd-Verteidigung¦河马防御¦دفاع فرس النهر
+Vulture Defense¦Défense du vautour¦Geier-Verteidigung¦秃鹫防御¦دفاع النسر
+English Orangutan¦Orang-outan anglais¦Englischer Orang-Utan¦英式猩猩开局¦الأورانغوتان الإنجليزي
+Slav Indian¦Slave-indienne¦Slawisch-Indisch¦斯拉夫-印度¦السلافي الهندي
+Pseudo Queen's Indian Defense¦Pseudo-ouest-indienne¦Pseudo-Damenindisch¦伪后翼印度防御¦شبه الهندي للوزير
+Queen's Indian Accelerated¦Ouest-indienne accélérée¦Beschleunigtes Damenindisch¦加速后翼印度¦الهندي للوزير المتسارع
+East Indian Defense¦Défense indienne orientale¦Ostindische Verteidigung¦东印度防御¦الدفاع الهندي الشرقي
+Lasker Simul Special¦Spéciale de Lasker¦Laskers Simultanspezial¦拉斯克特别开局¦خاصة لاسكر
+Queen's Pawn, Mengarini Attack¦Attaque Mengarini¦Mengarini-Angriff¦门加里尼进攻¦هجوم مينغاريني
+Global Opening¦Ouverture globale¦Globale Eröffnung¦全球开局¦الافتتاح العالمي
+Italian Game: Hungarian Defense¦Défense hongroise¦Ungarische Verteidigung¦匈牙利防御¦الدفاع المجري
+Bishop's Gambit¦Gambit du fou¦Läufergambit¦象弃兵¦غامبيت الفيل
+Two Knights, with Ng5¦Deux cavaliers, avec Ng5¦Zweispringer, mit Ng5¦双马，走 Ng5¦الحصانان، مع Ng5
+With Bg5: h6 and exchange¦Avec Bg5 : h6 et échange¦Mit Bg5: h6 und Abtausch¦走 Bg5：h6 并兑换¦مع Bg5: h6 ثم التبادل
+Main line: go for the King's Indian¦Ligne principale : vers l'est-indienne¦Hauptvariante: Übergang zu Königsindisch¦主变：转入王翼印度¦الخط الرئيسي: إلى الهندي للملك
+Main line: go for the Nimzo-Indian¦Ligne principale : vers la nimzo-indienne¦Hauptvariante: Übergang zu Nimzoindisch¦主变：转入尼姆佐-印度¦الخط الرئيسي: إلى النيمزو-هندي
+With e5, Spanish style¦Avec e5, à l'espagnole¦Mit e5, wie im Spanischen¦走 e5，西班牙式¦مع e5 على الطريقة الإسبانية
+Against normal development¦Contre un développement normal¦Gegen normale Entwicklung¦应对常规出子¦ضد التطوير العادي
+Against From's Gambit¦Contre le gambit From¦Gegen das From-Gambit¦应对弗罗姆弃兵¦ضد غامبيت فروم
+Against the French¦Contre la française¦Gegen Französisch¦应对法兰西防御¦ضد الفرنسي
+Against the King's Indian¦Contre l'est-indienne¦Gegen Königsindisch¦应对王翼印度¦ضد الهندي للملك
+Against the Alapin, with c3¦Contre l'Alapin, avec c3¦Gegen Alapin, mit c3¦应对阿拉平，走 c3¦ضد ألابين، مع c3
+With b6, giving the pawn back¦Avec b6, en rendant le pion¦Mit b6 und Bauernrückgabe¦走 b6，归还兵¦مع b6 وإعادة البيدق
+Slav with c6¦Slave avec c6¦Slawisch mit c6¦斯拉夫，走 c6¦السلافي مع c6
+Declined with e6¦Refusé avec e6¦Abgelehnt mit e6¦以 e6 拒弃¦مرفوض مع e6
+Wasp Variation¦Variante de la guêpe¦Wespen-Variante¦黄蜂变例¦تفريعة الدبور
+Goblin Variation¦Variante du lutin¦Kobold-Variante¦精灵变例¦تفريعة العفريت
