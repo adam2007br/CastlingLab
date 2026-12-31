@@ -53,11 +53,12 @@ How many games you lose on time, how many of those you were winning, when time t
 
 Also included:
 
-- A course from scratch with 23 lessons.
+- A course from scratch with 54 lessons: pieces, rules, tactics and checkmate patterns.
 - 40 famous games, explained or as a guess-the-move challenge.
 - Drills built from your own mistakes, and preparation for a specific opponent.
 - Your playing style and the openings that suit it.
 - Chess clock, rating calculator and analysis board.
+- Arrows and highlighted squares with the right mouse button, on every board.
 - Notation in 18 languages, plus long, coordinate, numeric and descriptive.
 
 ### Make it yours
@@ -207,6 +208,7 @@ The labeled games come from [open-brilly-finder](https://github.com/Dash1971/ope
 ## Privacy and security
 
 - The password never leaves the browser: a PBKDF2 digest with 600,000 rounds is sent, and the server stores a digest of that.
+- You can also sign in with another account (Google or Lichess). Only a digest of its identifier is stored, never the email.
 - The session lives in a cookie that page scripts can't read.
 - Queries are parameterized and attempts are rate limited. For that, a digest of the IP is stored, never the IP itself.
 - There are no ads or tracking cookies.
@@ -238,6 +240,6 @@ The full list is in the site's legal notice.
 
 ## Author
 
-**CastlingLab** · [@adam2007br](https://github.com/adam2007br)
+[@adam2007br](https://github.com/adam2007br)
 
 <sub>Made with the help of artificial intelligence. CastlingLab is not affiliated with Chess.com or Lichess.</sub>

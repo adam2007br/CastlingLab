@@ -19,7 +19,7 @@ const ROPA={
  chaleco:(a,b,c)=>pa('M-34-157Q0-146 34-157L28 4H-28z',b,6)+ln('M-30-104H30M-30-74H30M-29-44H29M-28-16H28',c,5)+ln('M-34-150L-28 4M34-150L28 4',TIN,6)+ln('M-112-92Q-74-80-34-90M-119-46Q-76-34-31-44M112-92Q74-80 34-90M119-46Q76-34 31-44',TIN,4,'opacity=".45"'),
  panuelo:(a,b,c)=>pa('M-76-148Q0-120 76-148 74-124 54-112L0-46-54-112Q-74-124-76-148z',b,6)+ci(-24,-106,5,c)+ci(24,-106,5,c)+ci(0,-88,5,c)+ci(-46,-124,4,c)+ci(46,-124,4,c)};
 /* p piel, s sombra, r ropa [corte,color,2,3], m manga, g mano; H cabeza; b detrás, i marcas, f cara, n hocico, t encima; o ojos [separación,y,rx,ry]; c cejas [y,color,grosor,largo]; q boca [y,ancho] */
-const KR={corona:(y,p)=>pa(p,'#e9b23f',6)};
+
 const PJS={
  peon:{p:'#efe3cb',s:'#d3bf9d',r:['disco','#8f3b3f','#74292f','#efe3cb'],m:'#8f3b3f',g:'#efe3cb',H:'M0-92C54-92 90-52 90-2 90 50 52 86 0 86-52 86-90 50-90-2-90-52-54-92 0-92z',
   i:ln('M-100-44Q0-72 100-44','#8f3b3f',25)+ln('M-100-58Q0-86 100-58M-100-31Q0-59 100-31',TIN,5),b:pa('M78-52L118-76 114-50 126-34 82-36z','#8f3b3f',6),f:ci(-56,36,13,'#e0a58c',0,8)+ci(56,36,13,'#e0a58c',0,8),o:[33,2,22,25],c:[-34,TIN,10,19],q:[48,24]},
@@ -64,7 +64,7 @@ const GS=Object.fromEntries(Object.entries({
  hab:[.2,.08,0,-5,0,4,.6,.5,.85,.1,2,0,-2,0,0,1,...CRU]}).map(([k,v])=>[k,Object.fromEntries(GK.map((q,i)=>[q,v[i]]))]));
 const n1=v=>Math.round(v*10)/10;
 const bocaD=(v,w)=>{const W=w*v.bw*1.12,l=-v.bs*7+v.bl*5,r=-v.bs*7-v.bl*5,c=v.bs*9,o=Math.max(0,v.ba)*w*1.55;return`M${n1(-W)} ${n1(l)}Q0 ${n1(c)} ${n1(W)} ${n1(r)}C${n1(W*.9)} ${n1(c+o*1.2)} ${n1(-W*.9)} ${n1(c+o*1.2)} ${n1(-W)} ${n1(l)}z`};
-const brazo=(s,x,y,ex,ey)=>`M${s*92}-104C${n1(s*92+(ex-s*92)*.62)} ${n1(-104+(ey+104)*.55)} ${n1(ex+(x-ex)*.32)} ${n1(ey+(y-ey)*.3+8)} ${n1(x)} ${n1(y)}`;
+
 /* un brazo son tres trazos de la misma curva, del hombro hacia la mano: así engorda arriba y afina en la muñeca */
 const brP=(s,x,y,ex,ey,F)=>{const[a,b]=F?F.sh:[92,-104],X=s*a;return[[X,b],[X+(ex-X)*.62,b+(ey-b)*.55],[ex+(x-ex)*.32,ey+(y-ey)*.3+8],[x,y]]};
 const mxp=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t],p1=p=>n1(p[0])+' '+n1(p[1]);

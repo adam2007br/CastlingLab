@@ -53,11 +53,12 @@ Cuántas partidas pierdes por tiempo, en cuántas ibas ganando, hacia qué jugad
 
 Y además:
 
-- Un curso desde cero con 23 lecciones.
+- Un curso desde cero con 54 lecciones: piezas, reglas, tácticas y patrones de mate.
 - 40 partidas célebres, explicadas o para adivinar la jugada.
 - Repaso de tus propios fallos y preparación contra un rival concreto.
 - Tu estilo de juego y las aperturas que mejor le van.
 - Reloj de ajedrez, calculadora de Elo y tablero de análisis.
+- Flechas y casillas marcadas con el clic derecho, en todos los tableros.
 - Notación en 18 idiomas, además de la larga, la de coordenadas, la numérica y las descriptivas.
 
 ### Ponlo a tu gusto
@@ -207,6 +208,7 @@ Las partidas etiquetadas vienen de [open-brilly-finder](https://github.com/Dash1
 ## Privacidad y seguridad
 
 - La contraseña no sale del navegador: se envía un resumen PBKDF2 de 600.000 vueltas, y el servidor guarda otro resumen de ese.
+- También se puede entrar con otra cuenta (Google o Lichess). Se guarda solo un resumen de su identificador, nunca el correo.
 - La sesión va en una cookie que el código de la página no puede leer.
 - Las consultas usan parámetros y hay límite de intentos. Para eso se guarda un resumen de la IP, nunca la IP.
 - No hay publicidad ni cookies de seguimiento.
@@ -238,6 +240,6 @@ La lista completa está en el aviso legal de la web.
 
 ## Autor
 
-**CastlingLab** · [@adam2007br](https://github.com/adam2007br)
+[@adam2007br](https://github.com/adam2007br)
 
 <sub>Hecho con ayuda de inteligencia artificial. CastlingLab no está afiliada a Chess.com ni a Lichess.</sub>

@@ -1,5 +1,5 @@
 /* cuenta */
-let games=[],stats={},me='',shown=12,run=0,er=[];const say=t=>{$('msg').textContent=t};
+let games=[],stats={},me='',shown=12,run=0,er=[];
 const get=async u=>{for(let i=0;;i++){const r=await fetch(u);if(r.status===429&&i<4){await zz(1500*(i+1));continue}if(!r.ok)throw Object.assign(Error(r.status),{st:r.status});return r.json()}};
 const limU=u=>u.trim().replace(/^@/,'').replace(/[?#].*$/,'').replace(/\/+$/,'').replace(/^.*\//,''),desdeM=k=>{const d=new Date();return k>900?0:+new Date(d.getFullYear(),d.getMonth()-k+1,1)};
 /* cada sitio con su API pública; las dos devuelven lo mismo: Elo por ritmo y partidas ya normalizadas */

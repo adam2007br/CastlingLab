@@ -70,11 +70,105 @@ const CURSO=[
 {id:'descubierto',n:'El ataque a la descubierta',t:'Una se aparta y la otra dispara',s:[
  {f:'4k3/8/8/4N3/8/8/8/4RK2 w - - 0 1',a:['e1e8'],p:'Si el caballo se quita, la torre da jaque. El caballo puede aprovechar para ir a donde más duela.'},
  {f:'4k3/7q/8/4N3/8/8/8/4RK2 w - - 0 1',j:['Ng6+','Nf7+','Ng4+','Nd7+','Nf3+','Nc4+','Nc6+','Nd3+'],p:'Aparta el caballo para que la torre dé jaque.'}]},
+{id:'tenedor',n:'El tenedor',t:'Una pieza ataca a dos',w:'Cuando dos piezas rivales están en casillas del mismo color, un caballo puede atacarlas a la vez. Mira sobre todo el rey, la dama y las torres sin defender.',s:[
+ {f:'r3k2r/1p3ppp/p7/3N4/8/8/PP3PPP/2R1K3 w kq - 0 1',j:['Nc7+'],p:'El caballo es el rey de los tenedores, porque nadie puede devolverle el ataque. Da jaque y ataca una torre a la vez.'},
+ {f:'4k3/pp3pp1/2r1n3/8/3P4/8/PP3PP1/3RK3 w - - 0 1',j:['d5'],p:'Un peón también hace tenedores, y son los más baratos: ataca dos piezas a la vez.'}]},
+{id:'doblejaque',n:'El jaque doble',t:'Dos piezas dan jaque a la vez',w:'Cuando tienes una torre, un alfil o la dama apuntando al rey con otra pieza tuya en medio. Si esa pieza se aparta dando jaque, el rival solo puede mover el rey.',s:[
+ {f:'3qkb2/3p1p2/8/8/4N3/8/6PP/4R1K1 w - - 0 1',j:['Nf6#','Nd6#'],p:'Si dos piezas dan jaque a la vez, no se puede tapar ni capturar a las dos: el rey tiene que moverse. Aquí no puede.'},
+ {f:'1k1r4/pp6/8/3n4/8/8/2P1P3/2BKQ3 b - - 0 1',j:['Nc3#','Ne3#'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'defensor',n:'Eliminar al defensor',t:'Quita la pieza que lo aguanta todo',w:'Cuando casi tienes un mate o una captura y solo una pieza lo impide. Pregúntate si puedes capturarla, aunque sea a cambio de algo.',s:[
+ {f:'r4rk1/5ppp/5n2/3N4/8/3Q4/2B3PP/6K1 w - - 0 1',j:['Nxf6+'],p:'La dama y el alfil apuntan a h7, pero el caballo de f6 lo defiende. Elimínalo.'},
+ {f:'1k6/pp3b2/4q3/8/4n3/2N5/PPP5/1KR4R b - - 0 1',j:['Nxc3+'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'desviacion',n:'La desviación',t:'Obliga a una pieza a dejar su puesto',w:'Cuando una pieza rival vigila una casilla decisiva. Ofrécele algo que tenga que capturar y la casilla quedará libre.',s:[
+ {f:'r5k1/5ppp/8/8/8/8/q4PPP/Q3R1K1 w - - 0 1',j:['Qxa2'],p:'La torre de a8 defiende su dama y también la última fila. No puede hacer las dos cosas: aprovéchalo.'},
+ {f:'1k1r3q/ppp4Q/8/8/8/8/PPP5/1K5R b - - 0 1',j:['Qxh7'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'atraccion',n:'La atracción',t:'Lleva una pieza a la casilla que te conviene',w:'Cuando un jaque o un mate funcionaría si una pieza rival estuviera en otra casilla. Busca un sacrificio que la lleve justo ahí.',s:[
+ {f:'1r5k/6pp/7N/8/2Q5/8/6PP/6K1 w - - 0 1',j:['Qg8+'],p:'El rey todavía tiene una salida en g8. Oblígale a taparla con su propia torre, aunque te cueste la dama.'},
+ {f:'6rk/6pp/7N/8/8/8/6PP/6K1 w - - 0 1',j:['Nf7#'],p:'La torre ha tenido que capturar y ahora encierra a su rey. Remata.'}]},
+{id:'sobrecarga',n:'La sobrecarga',t:'Una pieza con demasiado trabajo',w:'Cuenta qué defiende cada pieza rival. Si una defiende dos cosas, ataca la primera: al acudir, soltará la segunda.',s:[
+ {f:'3r2k1/5ppp/8/3n4/8/8/5PPP/3RR1K1 w - - 0 1',j:['Rxd5'],p:'La torre de d8 defiende el caballo y también vigila la última fila. Captura y mira qué pasa si recupera.'},
+ {f:'1k1rr3/ppp5/8/8/4N3/8/PPP5/1K2R3 b - - 0 1',j:['Rxe4'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'intermedia',n:'La jugada intermedia',t:'Antes de recuperar, mira si hay algo mejor',w:'Cada vez que te capturen algo. Antes de recuperar, repasa los jaques y las amenazas fuertes: la pieza casi siempre seguirá ahí una jugada después.',s:[
+ {f:'4r1k1/pp3ppp/8/8/8/2n5/PPQ2PPP/4R1K1 w - - 0 1',j:['Rxe8#'],p:'Las negras acaban de capturar en c3 y lo normal sería recuperar. No tengas prisa: hay una jugada mucho mejor.'},
+ {f:'1k1r4/ppp2qpp/5N2/8/8/8/PPP3PP/1K1R4 b - - 0 1',j:['Rxd1#'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'atrapada',n:'La pieza atrapada',t:'Quítale todas las salidas',w:'Cuando una pieza rival se mete en tu campo a por un peón. Antes de atacarla, mira qué casillas le quedan y quítaselas.',s:[
+ {f:'4k3/5ppp/8/8/8/8/bPP2PPP/2K5 w - - 0 1',j:['b3'],p:'El alfil ha ido a capturar un peón demasiado lejos. Ciérrale la puerta con un peón.'},
+ {f:'5k2/ppp2ppB/8/8/8/8/PPP5/3K4 b - - 0 1',j:['g6'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'perpetuo',n:'El jaque perpetuo',t:'Salva una partida perdida',w:'Cuando vas perdiendo y el rey rival está sin peones delante. Si tu dama encuentra dos casillas desde las que repetir jaque, la partida acaba en tablas.',s:[
+ {f:'6k1/5p1p/5Q2/8/8/8/qr6/7K w - - 0 1',j:['Qg5+','Qd8+'],p:'Las negras tienen torre de más y amenazan mate. No puedes ganar, pero sí dar jaques sin parar. Empieza.'},
+ {f:'k7/6RQ/8/8/8/2q5/P1P5/1K6 b - - 0 1',j:['Qb4+','Qe1+'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'menor',n:'Coronar en caballo',t:'A veces la dama no es lo mejor',w:'Cuando un peón va a coronar y el rey rival está a salto de caballo. También sirve pedir torre en vez de dama para no ahogar al rey.',s:[
+ {f:'8/q1P1k3/8/8/8/6P1/5P1P/2K5 w - - 0 1',j:['c8=N+'],p:'Si pides una dama, sigue la pelea. Hay una pieza que da jaque y ataca la dama a la vez.'},
+ {f:'2k5/5p1p/6p1/8/8/8/Q1p1K3/8 b - - 0 1',j:['c1=N+'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'molino',n:'El molino',t:'Un jaque tras otro, y una pieza en cada vuelta',w:'Cuando una torre y un alfil trabajan juntos contra el rey en la esquina. Cada jaque a la descubierta te regala una jugada libre.',s:[
+ {f:'5r1k/1b3pR1/5B2/8/8/8/6PP/6K1 w - - 0 1',j:['Rxf7+'],p:'Al apartarse la torre, el alfil da jaque. Así que la torre puede capturar lo que quiera: empieza por el peón que está junto al rey.'},
+ {f:'5rk1/1b3R2/5B2/8/8/8/6PP/6K1 w - - 1 2',j:['Rg7+'],p:'El rey ha salido. Vuelve con jaque para poner el molino en marcha otra vez: a la siguiente vuelta cae el alfil.'}]},
+{id:'griego',n:'El regalo griego',t:'El sacrificio de alfil en h7',w:'Necesitas tres cosas: un alfil que llegue a h7, un caballo que pueda saltar a g5 y la dama con camino libre a h5. Si falta una, piénsalo dos veces.',s:[
+ {f:'rnbq1rk1/pp1n1ppp/2p1p3/3pP3/1b1P4/2NB1N2/PPP2PPP/R1BQK2R w KQ - 0 1',j:['Bxh7+'],p:'Las negras han enrocado sin caballo en f6. Entrega el alfil para sacar al rey: después llegan el caballo a g5 y la dama a h5.'},
+ {f:'r1bqk2r/ppp2ppp/2nb1n2/1B1p4/3Pp3/2P1P3/PP1N1PPP/RNBQ1RK1 b kq - 0 1',j:['Bxh2+'],p:'Ahora con negras. Busca la misma idea.'}]}]},
+{g:'Patrones de mate',l:[
 {id:'pasillo',n:'El mate del pasillo',t:'La trampa de la última fila',s:[
  {f:'3r2k1/5ppp/8/8/8/8/5PPP/3RR1K1 w - - 0 1',j:['Rxd8#'],p:'El rey no tiene salida porque sus peones no se han movido. Remata.'},
  {f:'6k1/5ppp/8/8/8/8/r4PPP/1R4K1 w - - 0 1',j:['Rb8#'],p:'Otra vez. Para que no te pase a ti, avanza h3 o h6 cuando tengas un momento.'}]},
 {id:'coz',n:'El mate de la coz',t:'El caballo ahoga al rey entre los suyos',s:[
- {f:'6rk/6pp/8/6N1/8/8/8/6K1 w - - 0 1',j:['Nf7#'],p:'El rey está rodeado por sus propias piezas. Solo un caballo puede llegar.'}]}]},
+ {f:'6rk/6pp/8/6N1/8/8/8/6K1 w - - 0 1',j:['Nf7#'],p:'El rey está rodeado por sus propias piezas. Solo un caballo puede llegar.'}]},
+{id:'loco',n:'El mate del loco',t:'El más rápido que existe: dos jugadas',w:'En las primeras jugadas, si el rival mueve el peón de f y luego el de g. Para que no te pase, no toques el peón de f sin un buen motivo.',s:[
+ {f:'rnbqkbnr/pppp1ppp/8/4p3/6P1/5P2/PPPPP2P/RNBQKBNR b KQkq - 0 2',j:['Qh4#'],p:'Las blancas han movido los peones de f y g, y el camino hacia su rey está abierto. Juegas con negras.'},
+ {f:'rnbqkbnr/ppppp2p/5p2/6p1/3PP3/8/PPP2PPP/RNBQKBNR w KQkq - 0 3',j:['Qh5#'],p:'Las blancas también pueden darlo si las negras abren esa diagonal. Encuéntralo.'}]},
+{id:'pastor',n:'El mate del pastor',t:'Dama y alfil contra f7',w:'Es muy común entre principiantes. Para pararlo basta con defender f7 a tiempo o echar a la dama con g6 y desarrollar el caballo a f6 después.',s:[
+ {f:'r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4',j:['Qxf7#'],p:'En f7 solo defiende el rey, y tú atacas con dos piezas. Remata.'},
+ {f:'rnb1k1nr/pppp1ppp/8/2b1p3/4P2q/2N2N2/PPPP1PPP/R1BQKB1R b KQkq - 4 4',j:['Qxf2#'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'beso',n:'El beso de la muerte',t:'La dama pegada al rey, con apoyo',w:'Es el mate que más se repite. Cuando tu dama pueda acercarse al rey, busca qué pieza la apoya: un caballo, un alfil, un peón o tu propio rey.',s:[
+ {f:'5rk1/5ppp/8/6N1/8/3Q4/8/6K1 w - - 0 1',j:['Qxh7#'],p:'La dama junto al rey le quita casi todas las casillas. Solo necesita que otra pieza la defienda, y aquí lo hace el caballo.'},
+ {f:'1k6/8/4q3/8/1n6/8/PPP5/1KR5 b - - 0 1',j:['Qxa2#'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'greco',n:'El mate de Greco',t:'Alfil en la diagonal y dama por la columna h',w:'Cuando el rey está en h8, la columna h está abierta y tu alfil mira hacia g8. También funciona con una torre en lugar de la dama.',s:[
+ {f:'5r1k/6p1/8/8/2B5/8/6PP/3Q2K1 w - - 0 1',j:['Qh5#'],p:'El alfil le quita g8 y su propio peón le tapa g7. Solo falta abrir fuego por la columna h.'},
+ {f:'1k2q3/pp6/8/5b2/8/8/1P6/K1R5 b - - 0 1',j:['Qa4#'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'lolli',n:'El mate de Lolli',t:'Un peón en f6 y la dama en g7',w:'Cuando el rival ha movido el peón de g y consigues colocar un peón o un alfil en f6. Lleva la dama a h6 y amenaza mate en g7.',s:[
+ {f:'5rk1/5p1p/5PpQ/8/8/8/8/6K1 w - - 0 1',j:['Qg7#'],p:'Las negras jugaron g6 y dejaron huecos alrededor del rey. El peón de f6 los controla y apoya a la dama.'},
+ {f:'1k6/8/8/8/8/qPp5/P1P5/1KR5 b - - 0 1',j:['Qb2#'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'damiano',n:'El mate de Damiano',t:'Un peón en g6 y la dama en h7',w:'Cuando tienes un peón clavado en g6 y la columna h libre. A menudo las torres se sacrifican antes en h8 para que la dama llegue con jaque.',s:[
+ {f:'5rk1/6p1/6P1/7Q/8/8/8/6K1 w - - 0 1',j:['Qh7#'],p:'Un peón tan avanzado vale como una pieza. El de g6 apoya a la dama: llévala junto al rey.'},
+ {f:'1k6/8/8/8/q7/1p6/1P6/1KR5 b - - 0 1',j:['Qa2#'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'opera',n:'El mate de la Ópera',t:'Torre y alfil en la última fila',w:'Cuando el rey sigue en el centro y una columna abierta llega hasta él. Un alfil en g5 suele ser el apoyo perfecto para la torre.',s:[
+ {f:'1n2kb1r/p4ppp/4q3/4p1B1/4P3/8/PPP2PPP/2KR4 w k - 0 17',j:['Rd8#'],p:'Así acabó Morphy su partida más famosa, en la Ópera de París. La torre remata y el alfil la defiende.'},
+ {f:'2kr4/ppp2ppp/8/4p3/4P1b1/4Q3/P4PPP/1N2KB1R b K - 0 17',j:['Rd1#'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'morphy',n:'El mate de Morphy',t:'La torre corta la columna g y el alfil remata',w:'Cuando desaparece el peón de g del enroque rival. Pon una torre en esa columna y busca que el alfil llegue a la diagonal que apunta a h8.',s:[
+ {f:'5r1k/5p1p/8/8/7B/8/7P/6RK w - - 0 1',j:['Bf6#'],p:'El rey está en la esquina y tu torre no le deja salir por g8. Falta un jaque en la diagonal larga.'},
+ {f:'kr6/p7/8/b7/8/8/P1P5/K1R5 b - - 0 1',j:['Bc3#'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'arabe',n:'El mate árabe',t:'Torre y caballo en la esquina',w:'Cuando el rey está en la esquina y tienes una torre en la séptima fila. Lleva el caballo a f6, o a c6 en el otro lado.',s:[
+ {f:'7k/R7/5N2/8/8/8/8/6K1 w - - 0 1',j:['Rh7#'],p:'Es uno de los más antiguos que se conocen. El caballo defiende la torre y le quita al rey la casilla que le quedaba.'},
+ {f:'1k6/8/8/8/8/2n5/7r/K7 b - - 0 1',j:['Ra2#'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'anastasia',n:'El mate de Anastasia',t:'Caballo en e7 y torre en la columna h',w:'Cuando tu caballo llega a e7 con jaque y el rey se va a h7 o h8. Muchas veces antes hace falta sacrificar la dama en h7 para abrir la columna.',s:[
+ {f:'5r2/4Nppk/8/8/4R3/8/6PP/6K1 w - - 0 1',j:['Rh4#'],p:'El caballo de e7 vigila g8 y g6, y su propio peón le tapa g7. Lleva la torre al borde del tablero.'},
+ {f:'1k6/pp6/8/3r4/8/8/KPPn4/2R5 b - - 0 1',j:['Ra5#'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'esquina',n:'El mate de la esquina',t:'Torre en la columna g y salto de caballo',w:'Cuando el rey está en h8 con su peón en h7 y tú dominas la columna g. El caballo suele llegar a f7 desde g5, e5 o d6.',s:[
+ {f:'7k/7p/8/6N1/8/8/7P/6RK w - - 0 1',j:['Nf7#'],p:'La torre vigila g8 y g7 en cuanto el caballo se aparte. Salta con jaque.'},
+ {f:'kr6/p7/8/8/1n6/8/P7/K7 b - - 0 1',j:['Nc2#'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'boden',n:'El mate de Boden',t:'Dos alfiles que se cruzan',w:'Contra el enroque largo, si tienes los dos alfiles activos y ya no hay peón en b7. A veces se abre el camino entregando la dama en c6.',s:[
+ {f:'2kr4/3p4/8/8/5B2/3B4/6PP/6K1 w - - 0 1',j:['Ba6#'],p:'El rey ha enrocado largo y sus propias piezas le estorban. Un alfil ya corta una diagonal: usa el otro.'},
+ {f:'1k6/pp6/4b3/2b5/8/8/4P3/4RK2 b - - 0 1',j:['Bh3#'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'blackburne',n:'El mate de Blackburne',t:'Dos alfiles y un caballo',w:'Cuando tus dos alfiles apuntan al enroque y un caballo llega a g5. Muchas veces la dama se sacrifica antes para apartar al último defensor.',s:[
+ {f:'5rk1/7p/8/6N1/8/3B4/1B4PP/6K1 w - - 0 1',j:['Bxh7#'],p:'Un alfil domina la diagonal larga y el caballo apoya en h7. Remata con el otro alfil.'},
+ {f:'1k6/pp4b1/4b3/8/1n6/8/P7/1KR5 b - - 0 1',j:['Bxa2#'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'asfixia',n:'El mate de la asfixia',t:'Caballo en e7 y alfil en la diagonal larga',w:'Cuando falta el peón de g y tienes un alfil en la diagonal larga. Es primo del mate de la coz: el rey se ahoga entre sus propias piezas.',s:[
+ {f:'5rk1/5p1p/8/3N4/8/8/1B4PP/6K1 w - - 0 1',j:['Ne7#'],p:'El alfil controla g7 y h8, y las piezas negras tapan el resto. Lleva el caballo a dar jaque.'},
+ {f:'1k6/pp4b1/8/8/4n3/8/P1P5/1KR5 b - - 0 1',j:['Nd2#'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'charreteras',n:'El mate de las charreteras',t:'El rey, entre sus dos torres',w:'Cuando el rey está en el borde con piezas propias a los dos lados. La dama enfrente cubre las tres casillas que le quedan, sin necesidad de apoyo.',s:[
+ {f:'3rkr2/8/8/8/6Q1/8/6PP/6K1 w - - 0 1',j:['Qe6#'],p:'Las torres están a los lados del rey como las charreteras de un uniforme, y le quitan el sitio. Pon la dama delante, a dos casillas.'},
+ {f:'1k6/pp6/8/1q6/8/8/8/2RKR3 b - - 0 1',j:['Qd3#'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'golondrina',n:'El mate de la cola de golondrina',t:'Sus dos salidas están ocupadas',w:'Cuando el rey ha salido del borde y tiene piezas propias detrás en diagonal. Con la dama pegada y defendida, no hay salida.',s:[
+ {f:'3r1r2/4k3/8/3P4/6Q1/8/6PP/6K1 w - - 0 1',j:['Qe6#'],p:'Al rey solo le quedarían las dos casillas de atrás, y ahí están sus torres. Pon la dama justo delante, apoyada por el peón.'},
+ {f:'1k6/pp6/8/1q6/4p3/8/3K4/2R1R3 b - - 0 1',j:['Qd3#'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'legal2',n:'El mate de Légal',t:'Tres piezas menores contra el rey',w:'En la apertura, si el rival clava tu caballo de f3 contra la dama y tiene el rey en el centro. A veces ese caballo puede moverse igualmente.',s:[
+ {f:'r2q1bnr/ppp1kBpp/2np4/4N3/4P3/2N5/PPPP1PPP/R1BbK2R w KQ - 2 8',j:['Nd5#'],p:'Las blancas han entregado la dama y el rey negro ha acabado en medio del tablero. Un caballo termina el trabajo.'},
+ {f:'r1bBk2r/pppp1ppp/2n5/4p3/4n3/2NP4/PPP1KbPP/R2Q1BNR b kq - 2 8',j:['Nd4#'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'reti',n:'El mate de Réti',t:'El alfil remata y la torre lo defiende',w:'Cuando el rey sale al centro muy pronto y sus piezas siguen sin moverse. Un jaque doble suele ser lo que prepara el remate.',s:[
+ {f:'rnb2b1r/ppk2ppp/2p5/4q1B1/4n3/8/PPP2PPP/2KR1BNR w - - 2 11',j:['Bd8#'],p:'Réti ganó así a Tartakower en 11 jugadas. El rey tiene todas sus piezas alrededor, y ninguna le ayuda.'},
+ {f:'2kr1bnr/ppp2ppp/8/4N3/4Q1b1/2P5/PPK2PPP/RNB2B1R b - - 2 11',j:['Bd1#'],p:'Ahora con negras. Busca la misma idea.'}]},
+{id:'alfiles',n:'Mate con dos alfiles',t:'Llévalo a la esquina entre los tres',w:'Es un final que siempre se gana: rey y dos alfiles contra rey. Coloca los alfiles en diagonales vecinas, acerca el rey y empuja hacia una esquina.',s:[
+ {f:'7k/8/6K1/8/2B5/8/8/2B5 w - - 0 1',j:['Bb2#'],p:'Los dos alfiles juntos forman una red que el rey no puede cruzar. Con tu rey cerca, da el último jaque.'},
+ {f:'5b2/8/8/5b2/8/1k6/8/K7 b - - 0 1',j:['Bg7#'],p:'Ahora con negras. Busca la misma idea.'}]}]},
 {g:'Jugar mejor',l:[
 {id:'apertura',n:'Cómo empezar bien',t:'Tres reglas que siempre sirven',s:[
  {f:'rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2',m:['d4','d5','e4','e5'],p:'Primera: ocupa el centro. Desde ahí tus piezas llegan a todas partes.'},
