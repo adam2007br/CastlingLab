@@ -1,6 +1,6 @@
 /* Reúne todos los textos visibles de la web: código, página, aperturas, partidas célebres, servidor y aviso legal */
 const fs=require('fs'),{recorre,clave,tramos}=require('./saca.js');
-const MOD=['idioma','curso','iconos','piezas','temas','estilos','personajes','formas','core','notas','dibujos','data','stats','review','clase','tactica','learn','juegos','aprender','entreno','momentos','tiempo','app','arranque'];
+const MOD=['idioma','curso','iconos','piezas','temas','estilos','personajes','core','notas','dibujos','data','stats','review','clase','tactica','learn','juegos','aprender','entreno','momentos','tiempo','app','arranque'];
 const DIAS=/^(lunes|martes|miércoles|jueves|viernes|sábado|domingo)$/,PZS=/^(caballo|alfil|torre|dama|rey)$/;
 /* una palabra suelta en minúsculas puede ser un identificador: solo cuenta como texto en ciertos sitios */
 const vale=(x,k,f)=>{if(!/^[a-zñáéíóúü]+$/.test(k)||x.tpl)return true;const t=x.pa?.type;return f==='idioma'||t==='ConditionalExpression'||t==='BinaryExpression'&&!x.cmp||k==='material'||t==='ArrayExpression'&&(DIAS.test(k)||f==='momentos'&&PZS.test(k)||f==='stats'&&/^(blancas|negras)$/.test(k))};
