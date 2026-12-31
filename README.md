@@ -28,9 +28,9 @@ Cada jugada recibe una nota, de brillante a error grave, con la razón en palabr
 
 ### Míralo en la pizarra
 
-Si no ves la idea, el búho la dibuja: qué pieza mirar, qué amenaza y qué habría pasado con otra jugada.
+Si no ves la idea, tu entrenador la dibuja: qué pieza mirar, qué amenaza y qué habría pasado con otra jugada.
 
-<img src="docs/pizarra.es.webp" alt="El búho explica una jugada en la pizarra" width="100%">
+<img src="docs/pizarra.es.webp" alt="La lechuza Dora explica una jugada en la pizarra" width="100%">
 
 ### Descubre en qué se te va el reloj
 
@@ -63,9 +63,21 @@ Y además:
 
 ### Ponlo a tu gusto
 
-Diez temas completos, cada uno con su tablero, sus piezas y sus personajes redibujados. También puedes mezclar los tuyos.
+Diez temas completos, cada uno con su tablero, sus piezas, sus personajes y su pizarra. También puedes mezclar los tuyos.
 
 <img src="docs/temas.es.webp" alt="Los temas de tablero y piezas" width="100%">
+
+Los doce personajes están pintados y animados: saludan, celebran, se enfadan y señalan la pieza de la que hablan. Cada tema los rehace en su material, de la madera tallada al hielo o el neón.
+
+<img src="docs/personajes.webp" alt="Los doce personajes en seis de los diez temas" width="100%">
+
+<details>
+<summary><b>Ver las diez pizarras</b></summary>
+<br>
+
+![La pizarra en los diez temas](docs/pizarras.webp)
+
+</details>
 
 ### En el móvil y en seis idiomas
 

@@ -28,9 +28,9 @@ Every move gets a rating, from brilliant to blunder, with the reason in plain wo
 
 ### See it on the blackboard
 
-If you can't see the idea, the owl draws it: which piece to look at, what it threatens and what another move would have allowed.
+If you can't see the idea, your coach draws it: which piece to look at, what it threatens and what another move would have allowed.
 
-<img src="docs/pizarra.en.webp" alt="The owl explains a move on the blackboard" width="100%">
+<img src="docs/pizarra.en.webp" alt="Dora the owl explains a move on the blackboard" width="100%">
 
 ### Find out where your clock goes
 
@@ -63,9 +63,21 @@ Also included:
 
 ### Make it yours
 
-Ten complete themes, each with its own board, pieces and redrawn characters. You can also mix your own.
+Ten complete themes, each with its own board, pieces, characters and blackboard. You can also mix your own.
 
 <img src="docs/temas.en.webp" alt="The board and piece themes" width="100%">
+
+The twelve characters are painted and animated: they wave, celebrate, get cross and point at the piece they're talking about. Each theme remakes them in its own material, from carved wood to ice or neon.
+
+<img src="docs/personajes.webp" alt="The twelve characters in six of the ten themes" width="100%">
+
+<details>
+<summary><b>See all ten blackboards</b></summary>
+<br>
+
+![The blackboard in all ten themes](docs/pizarras.webp)
+
+</details>
 
 ### On your phone, in six languages
 
