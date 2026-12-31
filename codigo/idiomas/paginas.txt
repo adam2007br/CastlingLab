@@ -78,3 +78,8 @@ crear¦Crear cuenta¦Create account¦Créer un compte¦Konto erstellen¦创建�
 ini¦Inicio¦Home¦Accueil¦Startseite¦首页¦الرئيسية
 priv¦Privacidad y licencias¦Privacy and licenses¦Confidentialité et licences¦Datenschutz und Lizenzen¦隐私与许可¦الخصوصية والتراخيص
 tab¦Tablero de ajedrez¦Chessboard¦Échiquier¦Schachbrett¦国际象棋棋盘¦رقعة شطرنج
+sin¦Ahora sin ayuda¦Now without help¦Maintenant sans aide¦Jetzt ohne Hilfe¦现在独立完成¦والآن دون مساعدة
+pr1¦Da mate en una jugada.¦Give checkmate in one move.¦Mate en un coup.¦Setze in einem Zug matt.¦一步将杀。¦اقتل الملك في نقلة واحدة.
+pr2¦Hay mate en dos jugadas. ¿Cuál es la primera?¦There's a mate in two. What's the first move?¦Il y a un mat en deux coups. Quel est le premier ?¦Es gibt ein Matt in zwei Zügen. Wie lautet der erste?¦有两步杀。第一步怎么走？¦يوجد كش مات في نقلتين. ما النقلة الأولى؟
+pr3¦Busca la mejor jugada.¦Find the best move.¦Trouve le meilleur coup.¦Finde den besten Zug.¦找出最佳着法。¦ابحث عن أفضل نقلة.
+vol¦Ver todo: {n}¦See all: {n}¦Tout voir : {n}¦Alle ansehen: {n}¦查看全部：{n}¦عرض الكل: {n}

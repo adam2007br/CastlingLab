@@ -229,6 +229,7 @@ Las partidas etiquetadas vienen de [open-brilly-finder](https://github.com/Dash1
 
 - [Stockfish](https://stockfishchess.org) y Stockfish.js (GPL-3.0)
 - [chess.js](https://github.com/jhlywa/chess.js) (BSD-2-Clause)
+- Ejercicios de las lecciones: [base de problemas de Lichess](https://database.lichess.org/#puzzles) (CC0)
 - Nombres de aperturas: [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0) y [eco.json](https://github.com/JeffML/eco.json) (MIT)
 - Libro de aperturas: eco.json (MIT) y los libros gm2001 (Oliver Deville) y Rodent (Pawel Koziol)
 - Sonido de las piezas: [Kenney](https://kenney.nl) (CC0)

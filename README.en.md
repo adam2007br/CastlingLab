@@ -229,6 +229,7 @@ The labeled games come from [open-brilly-finder](https://github.com/Dash1971/ope
 
 - [Stockfish](https://stockfishchess.org) and Stockfish.js (GPL-3.0)
 - [chess.js](https://github.com/jhlywa/chess.js) (BSD-2-Clause)
+- Lesson exercises: [Lichess puzzle database](https://database.lichess.org/#puzzles) (CC0)
 - Opening names: [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0) and [eco.json](https://github.com/JeffML/eco.json) (MIT)
 - Opening book: eco.json (MIT) and the gm2001 (Oliver Deville) and Rodent (Pawel Koziol) books
 - Piece sounds: [Kenney](https://kenney.nl) (CC0)
