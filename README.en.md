@@ -14,7 +14,7 @@ Connect your chess.com or Lichess username. Your coach reviews every move with S
 
 <img src="docs/demo.en.gif" alt="CastlingLab" width="860">
 
-[Features](#features) · [How it works](#how-it-works) · [The analysis](#how-the-analysis-works) · [Accuracy](#accuracy) · [Author](#author)
+[Features](#features) · [How it works](#how-it-works) · [The analysis](#how-the-analysis-works) · [Accuracy](#accuracy) · [Where it runs](#where-it-runs) · [Author](#author)
 
 </div>
 
@@ -46,14 +46,14 @@ How many games you lose on time, how many of those you were winning, when time t
 <td width="50%"><img src="docs/practicar.en.webp" alt="The eight opponents and the practice games" width="100%"></td>
 </tr>
 <tr>
-<td><b>146 openings and 3,865 variations</b><br>With evaluations, recommended lines and a "from memory" mode.</td>
+<td><b>146 openings and 3,865 variations</b><br>With evaluations, recommended lines and an unaided test to see if you know it.</td>
 <td><b>Eight opponents and plenty of drills</b><br>From one who hangs pieces to Stockfish, plus puzzles, endgames and timed challenges.</td>
 </tr>
 </table>
 
 Also included:
 
-- A course from scratch with 54 lessons: pieces, rules, tactics and checkmate patterns.
+- A course from scratch with 54 lessons: pieces, rules, tactics and checkmate patterns. First the idea, then more than 600 exercises to check you have learned it.
 - 40 famous games, explained or as a guess-the-move challenge.
 - Drills built from your own mistakes, and preparation for a specific opponent.
 - Your playing style and the openings that suit it.
@@ -205,13 +205,23 @@ The labeled games come from [open-brilly-finder](https://github.com/Dash1971/ope
 - **Your time.** It reads the game's clock marks to show where your time goes and whether thinking longer paid off.
 - **Opening encyclopedia.** Each of the 3,865 variations has its evaluation. For 55 openings, the recommended lines were chosen by hand.
 
-## Privacy and security
+## Where it runs
 
-- The password never leaves the browser: a PBKDF2 digest with 600,000 rounds is sent, and the server stores a digest of that.
-- You can also sign in with another account (Google or Lichess). Only a digest of its identifier is stored, never the email.
-- The session lives in a cookie that page scripts can't read.
-- Queries are parameterized and attempts are rate limited. For that, a digest of the IP is stored, never the IP itself.
-- There are no ads or tracking cookies.
+| Part | Where |
+|---|---|
+| Code | GitHub. Every change to `main` is published automatically |
+| Website and server | Cloudflare Workers |
+| Database | Cloudflare D1 |
+| Domain, HTTPS and protection | Cloudflare |
+| Email | Cloudflare to receive and Resend to send |
+| Sign-in | Email and password, Google or Lichess |
+| Analysis | Stockfish, on each person's own device |
+| Games | Public API of chess.com and Lichess |
+| Donations | Ko-fi |
+
+## Privacy
+
+Passwords and emails are stored protected and can't be read. There are no ads or tracking cookies. The details are in the [privacy notice](https://castlinglab.com/en/legal.html).
 
 ## Technologies
 

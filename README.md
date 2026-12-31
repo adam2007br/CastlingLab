@@ -14,7 +14,7 @@ Conecta tu usuario de chess.com o de Lichess. Tu entrenador revisa cada jugada c
 
 <img src="docs/demo.es.gif" alt="CastlingLab" width="860">
 
-[Funciones](#funciones) · [Cómo funciona](#cómo-funciona) · [El análisis](#cómo-funciona-el-análisis) · [Precisión](#precisión) · [Autor](#autor)
+[Funciones](#funciones) · [Cómo funciona](#cómo-funciona) · [El análisis](#cómo-funciona-el-análisis) · [Precisión](#precisión) · [Dónde está montado](#dónde-está-montado) · [Autor](#autor)
 
 </div>
 
@@ -46,14 +46,14 @@ Cuántas partidas pierdes por tiempo, en cuántas ibas ganando, hacia qué jugad
 <td width="50%"><img src="docs/practicar.es.webp" alt="Los ocho rivales y los juegos de práctica" width="100%"></td>
 </tr>
 <tr>
-<td><b>146 aperturas y 3865 variantes</b><br>Con evaluación, líneas recomendadas y modo «de memoria».</td>
+<td><b>146 aperturas y 3865 variantes</b><br>Con evaluación, líneas recomendadas y una prueba sin ayuda para ver si te la sabes.</td>
 <td><b>Ocho rivales y muchos juegos</b><br>Desde quien se deja piezas hasta Stockfish, además de problemas, finales y contrarreloj.</td>
 </tr>
 </table>
 
 Y además:
 
-- Un curso desde cero con 54 lecciones: piezas, reglas, tácticas y patrones de mate.
+- Un curso desde cero con 54 lecciones: piezas, reglas, tácticas y patrones de mate. Primero la idea y luego más de 600 ejercicios para comprobar si la has aprendido.
 - 40 partidas célebres, explicadas o para adivinar la jugada.
 - Repaso de tus propios fallos y preparación contra un rival concreto.
 - Tu estilo de juego y las aperturas que mejor le van.
@@ -205,13 +205,23 @@ Las partidas etiquetadas vienen de [open-brilly-finder](https://github.com/Dash1
 - **Tu tiempo.** Usa las marcas de reloj de la partida para ver dónde lo gastas y si pensar más te sirvió de algo.
 - **Enciclopedia de aperturas.** Cada una de las 3865 variantes tiene su evaluación. En 55 aperturas, las líneas recomendadas están elegidas a mano.
 
-## Privacidad y seguridad
+## Dónde está montado
 
-- La contraseña no sale del navegador: se envía un resumen PBKDF2 de 600.000 vueltas, y el servidor guarda otro resumen de ese.
-- También se puede entrar con otra cuenta (Google o Lichess). Se guarda solo un resumen de su identificador, nunca el correo.
-- La sesión va en una cookie que el código de la página no puede leer.
-- Las consultas usan parámetros y hay límite de intentos. Para eso se guarda un resumen de la IP, nunca la IP.
-- No hay publicidad ni cookies de seguimiento.
+| Parte | Dónde |
+|---|---|
+| Código | GitHub. Cada cambio en `main` se publica solo |
+| Web y servidor | Cloudflare Workers |
+| Base de datos | Cloudflare D1 |
+| Dominio, HTTPS y protección | Cloudflare |
+| Correo | Cloudflare para recibir y Resend para enviar |
+| Inicio de sesión | Correo y contraseña, Google o Lichess |
+| Análisis | Stockfish, en el dispositivo de cada persona |
+| Partidas | API pública de chess.com y de Lichess |
+| Donaciones | Ko-fi |
+
+## Privacidad
+
+Las contraseñas y los correos se guardan protegidos y no se pueden leer. No hay publicidad ni cookies de seguimiento. Los detalles están en el [aviso de privacidad](https://castlinglab.com/legal.html).
 
 ## Tecnologías
 
