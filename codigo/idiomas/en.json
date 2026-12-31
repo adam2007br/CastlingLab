@@ -2261,4 +2261,14 @@
 "Repetir los fallados":"Repeat the missed ones",
 "Practicar con otros":"Practice with others",
 "Repasar la lección":"Review the lesson",
-"{0} de {1} a la primera":"{0} of {1} on the first try"}
+"{0} de {1} a la primera":"{0} of {1} on the first try",
+"Tu cuenta ya tiene un correo guardado. Sirve para entrar y para recuperar la contraseña.":"Your account already has an email saved. You can use it to sign in and recover your password.",
+"Tu cuenta todavía no tiene correo. Añádelo para poder recuperar la contraseña si la olvidas.":"Your account doesn't have an email yet. Add one so you can recover your password if you forget it.",
+"Correo nuevo":"New email",
+"Tu correo":"Your email",
+"Tu contraseña actual":"Your current password",
+"Escribe también tu contraseña actual.":"Enter your current password too.",
+"Correo guardado. Ya puedes entrar con él y recuperar la contraseña.":"Email saved. You can now sign in with it and recover your password.",
+"Si no llega, tu cuenta puede ser antigua y no tener correo guardado. Entra con tu código de recuperación, o con Google o Lichess si los conectaste.":"If it doesn't arrive, your account may be an older one with no email saved. Use your recovery code, or sign in with Google or Lichess if you connected them.",
+"Tu cuenta no tiene correo. Añádelo para poder recuperar la contraseña.":"Your account has no email. Add one so you can recover your password.",
+"Añadir correo":"Add email"}

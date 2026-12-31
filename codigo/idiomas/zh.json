@@ -2261,4 +2261,14 @@
 "Repetir los fallados":"重做错题",
 "Practicar con otros":"换一组练习",
 "Repasar la lección":"复习本课",
-"{0} de {1} a la primera":"一次答对 {0}/{1}"}
+"{0} de {1} a la primera":"一次答对 {0}/{1}",
+"Tu cuenta ya tiene un correo guardado. Sirve para entrar y para recuperar la contraseña.":"你的账号已保存邮箱，可用于登录和找回密码。",
+"Tu cuenta todavía no tiene correo. Añádelo para poder recuperar la contraseña si la olvidas.":"你的账号还没有邮箱。添加后，忘记密码时就能找回。",
+"Correo nuevo":"新邮箱",
+"Tu correo":"你的邮箱",
+"Tu contraseña actual":"你的当前密码",
+"Escribe también tu contraseña actual.":"还需输入当前密码。",
+"Correo guardado. Ya puedes entrar con él y recuperar la contraseña.":"邮箱已保存，现在可以用它登录和找回密码。",
+"Si no llega, tu cuenta puede ser antigua y no tener correo guardado. Entra con tu código de recuperación, o con Google o Lichess si los conectaste.":"如果没有收到，可能是你的旧账号没有保存邮箱。请使用恢复码，或用已绑定的 Google 或 Lichess 登录。",
+"Tu cuenta no tiene correo. Añádelo para poder recuperar la contraseña.":"你的账号没有邮箱。添加后才能找回密码。",
+"Añadir correo":"添加邮箱"}
