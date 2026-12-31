@@ -53,7 +53,7 @@ How many games you lose on time, how many of those you were winning, when time t
 
 Also included:
 
-- A course from scratch with 54 lessons: pieces, rules, tactics and checkmate patterns. First the idea, then more than 600 exercises to check you have learned it.
+- A course from scratch with 77 lessons: pieces, rules, tactics and checkmate patterns. First the idea, then more than 800 exercises to check you have learned it.
 - 40 famous games, explained or as a guess-the-move challenge.
 - Drills built from your own mistakes, and preparation for a specific opponent.
 - Your playing style and the openings that suit it.

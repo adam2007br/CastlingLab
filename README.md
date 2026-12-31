@@ -53,7 +53,7 @@ Cuántas partidas pierdes por tiempo, en cuántas ibas ganando, hacia qué jugad
 
 Y además:
 
-- Un curso desde cero con 54 lecciones: piezas, reglas, tácticas y patrones de mate. Primero la idea y luego más de 600 ejercicios para comprobar si la has aprendido.
+- Un curso desde cero con 77 lecciones: piezas, reglas, tácticas y patrones de mate. Primero la idea y luego más de 800 ejercicios para comprobar si la has aprendido.
 - 40 partidas célebres, explicadas o para adivinar la jugada.
 - Repaso de tus propios fallos y preparación contra un rival concreto.
 - Tu estilo de juego y las aperturas que mejor le van.

@@ -10,7 +10,7 @@ const LG={
  ar:{n:'العربية',loc:'ar-u-nu-latn',og:'ar_AR',t:'CastlingLab: حلّل مبارياتك وتعلّم الشطرنج مجانًا',d:'حلّل مبارياتك في chess.com أو Lichess مجانًا مع Stockfish، وتعلّم الافتتاحات وتدرّب بتمارين مشروحة بالعربية.'}};
 const LL=Object.keys(LG),DIC={},OPD={};for(const l of LL)if(l!=='es'){DIC[l]=JSON.parse(R('idiomas/'+l+'.json'));OPD[l]=JSON.parse(R('idiomas/op.'+l+'.json'))}
 const FAL={},busca=(l,mod)=>k=>{const d=DIC[l],x=d[mod+'\u0001'+k]??d[k];return x==null?undefined:N.aisla(x,l)};
-const P=JSON.parse(R('src/problemas.json')),D={torneo:JSON.parse(R('src/torneo.json')),gol:JSON.parse(R('src/golpes.json')),ml:JSON.parse(R('src/modelos.json')),pz:P.map(p=>p.slice(0,4)),nm:JSON.parse(R('src/names.json')),bk:R('src/book.b64').trim()};
+const P=JSON.parse(R('src/problemas.json')),D={torneo:JSON.parse(R('src/torneo.json')),gol:JSON.parse(R('src/golpes.json')),ml:JSON.parse(R('src/modelos.json')),pz:P.map(p=>p.slice(0,4)),nm:JSON.parse(R('src/names.json')),bk:R('src/book.b64').trim(),ne:Object.fromEntries(Object.entries(JSON.parse(R('src/practica.json'))).map(([k,v])=>[k,v.length]))};
 const MOD=K.MOD.filter(m=>m!=='arranque'),trad=(m,l)=>{const c=R('src/'+m+'.js');return l==='es'?c:traduce(c,busca(l,m),(x,k)=>K.vale(x,k,m),l==='zh').replace(/\}, \$\{/g,l==='zh'?'}，${':l==='ar'?'}، ${':'}, ${').replace(/\$\{sig\.n\}\. |\}\.( |(?=<\/|`))/g,q=>l==='zh'&&q[0]==='}'?'}。':q)};
 const pre=l=>`const IDI=${JSON.stringify(l)},LOC=${JSON.stringify(LG[l].loc)},RZ=${JSON.stringify(l==='es'?'/':'/'+l+'/')};\n`;
 const letra=(x,l)=>l==='ar'?x.replace(/,(system-ui|serif|sans-serif|monospace|ui-monospace)(?=[,"'`;}])/g,(q,k)=>k==='ui-monospace'?q:',Noto Sans Arabic Variable,'+k):x;

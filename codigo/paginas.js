@@ -22,7 +22,7 @@ const OPS=(l)=>{const O=[];let o,v;for(const r of textos(l).op.trim().split('\n'
 const OE=OPS('es'),fam=[...new Set(OE.map(o=>o.n))].map(n=>({n,i:OE.map((o,i)=>o.n===n?i:-1).filter(i=>i>=0)})),AE=aper('es');
 const M={};   // clave -> {l:{url,t,d,h}}
 const pon=(k,l,u,t,d,c,o={})=>{(M[k]||={})[l]={u,t,d,c,...o}};
-const LEC=CURSO.flatMap((g,gi)=>g.l.map(x=>({...x,g:gi}))),SEC=g=>g===2?'ta':g===3?'ma':'ap';
+const LEC=CURSO.flatMap((g,gi)=>g.l.map(x=>({...x,g:gi}))),SEC=x=>x.c||CURSO[x.g].c;
 for(const l of LL){const B=base(l),en=OPS('en'),O=OPS(l),AP=aper(l),raiz=s=>B+X('sec.'+s,l)+'/',us=new Set,nu=(s,n,e)=>{let q=slug(l==='zh'||l==='ar'?e:n)||slug(e);const b=q;for(let i=2;us.has(s+q);i++)q=b+'-'+i;us.add(s+q);return raiz(s)+q+'/'};
  const corta=s=>{s=s.replace(/\s+/g,' ').trim();if(s.length<=158)return s;const c=s.slice(0,158),i=Math.max(c.lastIndexOf('. '),c.lastIndexOf('。'),c.lastIndexOf('؟ '));return i>70?c.slice(0,i+1):c.slice(0,c.lastIndexOf(' ')>60?c.lastIndexOf(' '):157)+'…'};
  const cta=(k,h)=>`<aside class="ct"><div><h2>${X('cta.'+k,l)}</h2><p>${X('cta.'+k+'.d',l)}</p></div><a class="bt" href="${B}#${h}">${X('cta.x',l)}</a></aside>`;
@@ -42,17 +42,17 @@ for(const l of LL){const B=base(l),en=OPS('en'),O=OPS(l),AP=aper(l),raiz=s=>B+X(
  {const L=c=>fam.map((f,k)=>[f,k]).filter(([f])=>OE[f.i[0]].c===c).map(([f,k])=>{const o=O[f.i[0]],c=new Chess();for(const[s]of o.l[0].m.slice(0,6))c.move(s);return`<li><a href="${ur[k]}">${tab(c.fen(),{flip:o.c==='b',al:o.n})}<b>${E(o.n)}</b><span>${E(o.t)}</span></a></li>`}).join('');
   pon('hop',l,raiz('op'),X('hub.op.t',l),X('hub.op.d',l),`<h1>${X('hub.op.t',l)}</h1><p class="en">${X('hub.op.d',l)}</p><section><h2>${X('con.w',l)}</h2><ul class="tj">${L('w')}</ul></section><section><h2>${X('con.b',l)}</h2><ul class="tj">${L('b')}</ul></section>`+cta('x','crear'),{s:'op',n:X('nav.op',l),h:1})}
  /* lecciones */
- const ul=LEC.map(x=>nu(SEC(x.g),t1(x.n,l),t1(x.n,'en')));
+ const ul=LEC.map(x=>nu(SEC(x),t1(x.n,l),t1(x.n,'en')));
  LEC.forEach((x,k)=>{const n=t1(x.n,l),pa=x.s.filter(s=>!s.j&&!s.e),ej=x.s.filter(s=>s.j),es=x.s.filter(s=>s.e&&!s.j);let h=`<p class="en">${E(t1(x.t,l))}.</p>`;
   for(const s of pa)h+=`<section class="ej">${tab(s.f,{flip:s.f.split(' ')[1]==='b',m:s.m,a:s.a,al:n})}<div><p>${E(t1(s.p,l))}</p></div></section>`;
   if(x.w)h+=`<section class="cu"><h2>${X('cua',l)}</h2><p>${E(t1(x.w,l))}</p></section>`;
   if(ej.length)h+=`<section><h2>${X('eje',l)}</h2>${ej.map(s=>ejer(l,s.f,s.j,t1(s.p,l),n)).join('')}</section>`;
   const pr=(PRA[x.id]||[]).filter(e=>e[1][0]!=='*'),un=pr.filter(e=>!e[1].includes(' ')),q=[...un.slice(0,3),...pr.filter(e=>!un.includes(e)).slice(0,6-Math.min(3,un.length))].slice(0,5);
   if(q.length)h+=`<section><h2>${X('sin',l)}</h2>${q.map(([f,j])=>{const m=j.split(' ');return ejer(l,f,[m[0]],X(/#$/.test(j)?m.length>1?'pr2':'pr1':'pr3',l),n)}).join('')}</section>`;
-  {const g=LEC.map((_,j)=>j).filter(j=>SEC(LEC[j].g)===SEC(x.g)),z=g[(g.indexOf(k)+1)%g.length];h+=sigu(ul[z],t1(LEC[z].n,l),raiz(SEC(x.g)),X('nav.'+SEC(x.g),l),l)}
-  h+=cta('le','abrir-le-'+x.id);const her=LEC.map((_,j)=>j).filter(j=>j!==k&&SEC(LEC[j].g)===SEC(x.g)),st=her.findIndex(j=>j>k),se=[...(st<0?[]:her.slice(st)),...her].slice(0,6);h+=`<nav class="ma"><h2>${X('mas',l)}</h2><ul>${se.map(j=>`<li><a href="${ul[j]}">${E(t1(LEC[j].n,l))}</a></li>`).join('')}</ul></nav>`;
-  pon('le'+x.id,l,ul[k],X('ti.le',l,{n}),corta(t1(x.t,l)+(l==='zh'?'。':'. ')+t1(x.s[0].p,l)),`<h1>${E(n)}</h1>`+h,{s:SEC(x.g),n})});
- for(const s of['ta','ma','ap']){const gs=[...new Set(LEC.filter(x=>SEC(x.g)===s).map(x=>x.g))];pon('h'+s,l,raiz(s),X(`hub.${s}.t`,l),X(`hub.${s}.d`,l),`<h1>${X(`hub.${s}.t`,l)}</h1><p class="en">${X(`hub.${s}.d`,l)}</p>`+gs.map(g=>`<section>${gs.length>1?`<h2>${E(t1(CURSO[g].g,l))}</h2>`:''}<ul class="tj">${LEC.map((x,k)=>x.g!==g?'':(q=>`<li><a href="${ul[k]}">${tab(q.f,{flip:q.f.split(' ')[1]==='b',m:q.m,a:q.a,al:t1(x.n,l)})}<b>${E(t1(x.n,l))}</b><span>${E(t1(x.t,l))}</span></a></li>`)(x.s.find(s=>s.j||s.a||s.m)||x.s[0])).join('')}</ul></section>`).join('')+cta('x','crear'),{s,n:X('nav.'+s,l),h:1})}
+  {const g=LEC.map((_,j)=>j).filter(j=>SEC(LEC[j])===SEC(x)),z=g[(g.indexOf(k)+1)%g.length];h+=sigu(ul[z],t1(LEC[z].n,l),raiz(SEC(x)),X('nav.'+SEC(x),l),l)}
+  h+=cta('le','abrir-le-'+x.id);const her=LEC.map((_,j)=>j).filter(j=>j!==k&&SEC(LEC[j])===SEC(x)),st=her.findIndex(j=>j>k),se=[...(st<0?[]:her.slice(st)),...her].slice(0,6);h+=`<nav class="ma"><h2>${X('mas',l)}</h2><ul>${se.map(j=>`<li><a href="${ul[j]}">${E(t1(LEC[j].n,l))}</a></li>`).join('')}</ul></nav>`;
+  pon('le'+x.id,l,ul[k],X('ti.le',l,{n}),corta(t1(x.t,l)+(l==='zh'?'。':'. ')+t1(x.s[0].p,l)),`<h1>${E(n)}</h1>`+h,{s:SEC(x),n})});
+ for(const s of['ta','ma','ap']){const gs=[...new Set(LEC.filter(x=>SEC(x)===s).map(x=>x.g))];pon('h'+s,l,raiz(s),X(`hub.${s}.t`,l),X(`hub.${s}.d`,l),`<h1>${X(`hub.${s}.t`,l)}</h1><p class="en">${X(`hub.${s}.d`,l)}</p>`+gs.map(g=>`<section>${gs.length>1?`<h2>${E(t1(CURSO[g].g,l))}</h2>`:''}<ul class="tj">${LEC.map((x,k)=>x.g!==g||SEC(x)!==s?'':(q=>`<li><a href="${ul[k]}">${tab(q.f,{flip:q.f.split(' ')[1]==='b',m:q.m,a:q.a,al:t1(x.n,l)})}<b>${E(t1(x.n,l))}</b><span>${E(t1(x.t,l))}</span></a></li>`)(x.s.find(s=>s.j||s.a||s.m)||x.s[0])).join('')}</ul></section>`).join('')+cta('x','crear'),{s,n:X('nav.'+s,l),h:1})}
  /* herramientas */
  const par=(k,n)=>Array.from({length:n},(_,i)=>`<section class="tx"><h2>${X(`${k}.${i+1}h`,l)}</h2><p>${X(`${k}.${i+1}`,l)}</p></section>`).join(''),cab=k=>`<h1>${X(k+'.t',l)}</h1><p class="en">${X(k+'.d',l)}</p>`;
  pon('an',l,raiz('an'),X('an.t',l),X('an.d',l),cab('an')+`<p><a class="bt" href="${B}#crear">${X('cta.x',l)}</a></p>`+par('an',3)+cta('x','crear'),{s:'an',n:X('nav.an',l),h:1});
