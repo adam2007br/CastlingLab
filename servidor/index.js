@@ -178,7 +178,7 @@ async function manda(env, para, l, url) {
     html: `<div dir="${dir}" lang="${l}" style="font:16px/1.6 system-ui,sans-serif;color:#1a1b19;max-width:480px;margin:auto;padding:24px"><h1 style="font-size:22px;margin:0 0 14px">${asunto}</h1><p>${a}</p><p style="margin:24px 0"><a href="${url}" style="display:inline-block;background:#1a1b19;color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:8px">${b}</a></p><p style="color:#666">${c}</p></div>` }) });
   if (!r.ok) console.error('correo', r.status);
 }
-const ficha = u => ({ id: u.id, nombre: u.nombre, mascota: u.mascota, chesscom: u.chesscom, publico: !!u.publico, creado: u.creado, con_correo: !!u.correo });
+const ficha = u => ({ id: u.id, nombre: u.nombre, mascota: u.mascota, chesscom: u.chesscom, creado: u.creado, con_correo: !!u.correo });
 const cogido = e => { if (/usuarios\.correo|i_correo/i.test(String(e))) falla('Ese correo ya tiene cuenta. Prueba a entrar.', 409); if (/UNIQUE/i.test(String(e))) falla('Ese nombre ya está cogido.', 409); throw e; };
 /* Los valores ya están guardados como JSON válido: se unen sin volver a interpretarlos, que gasta mucha menos CPU. */
 const une = (filas, k, v) => '{' + filas.map(f => `${JSON.stringify(f[k])}:${f[v]}`).join(',') + '}';
@@ -205,10 +205,6 @@ const GET = {
   async nuevo(p) {   // Quien vuelve de Google y compañía sin cuenta aquí: solo le falta elegir nombre
     const d = await abreSello('nuevo', p.lee(NUEVO)); if (!d) falla(CADUCADO, 401);
     return p.json({ ok: 1, con: d.k, nombre: d.nombre });
-  },
-  async clasificacion(p) {
-    const u = await p.yo(false), { results: l } = await p.q('SELECT id,nombre,mascota,xp FROM usuarios WHERE publico=1 AND xp>0 ORDER BY xp DESC, id LIMIT 25').all();
-    return p.json({ ok: 1, lista: l.map(x => ({ nombre: x.nombre, mascota: x.mascota, xp: x.xp, yo: u?.id === x.id })) });
   },
   async directo(p) { return p.json(await directo(p)); },
 };
@@ -298,7 +294,6 @@ const POST = {
   },
   async cuenta(p) {   // Cambia nombre, contraseña o visibilidad
     const u = await p.yo(), b = p.b;
-    if ('publico' in b) await p.q('UPDATE usuarios SET publico=? WHERE id=?', b.publico ? 1 : 0, u.id).run();
     if ('nombre' in b) { const n = txt(b.nombre, 60); await p.q('UPDATE usuarios SET nombre=?, nombre_clave=? WHERE id=?', n, nombreClave(n), u.id).run().catch(cogido); }
     if ('correo' in b) {
       await p.freno('cuenta', 10, 600);
