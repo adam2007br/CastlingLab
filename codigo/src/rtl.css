@@ -4,3 +4,5 @@
 .bw.con{margin:0 0 24px 22px}.cy{right:100%;left:auto}.play:has(.con) .pl span{padding-right:0}
 @media(max-width:760px){.bw.con{margin:0 0 20px 16px}}
 .ctl,.nch b,.f1b{direction:ltr;unicode-bidi:isolate}.plan>button>svg{transform:scaleX(-1)}
+.key button b,.moc span b,.kd,.sube,.baja1{direction:ltr;unicode-bidi:isolate}
+em.up,em.dn{direction:ltr;unicode-bidi:isolate}

@@ -193,6 +193,11 @@ const GET = {
     const u = await p.yo(), f = await p.q('SELECT analisis FROM partidas WHERE usuario_id=? AND partida=?', u.id, p.url.searchParams.get('id') || '').first();
     return f ? p.json(`{"ok":1,"analisis":${f.analisis}}`) : falla('No está.', 404);
   },
+  async revisiones(p) {   // Las revisiones guardadas, de cuarenta en cuarenta
+    const u = await p.yo(); await p.freno('revisiones', 300, 600);
+    const { results: a } = await p.q('SELECT partida,analisis FROM partidas WHERE usuario_id=? ORDER BY revisada_en DESC, partida LIMIT 40 OFFSET ?', u.id, num(p.url.searchParams.get('desde'), 0, MAX_PARTIDAS)).all();
+    return p.json(`{"ok":1,"analisis":${une(a, 'partida', 'analisis')}}`);
+  },
   async exportar(p) {   // Todo lo que la web guarda de ti
     const u = await p.yo(), [d, g, c] = await p.db.batch([p.q('SELECT clave,valor FROM datos WHERE usuario_id=?', u.id), p.q('SELECT * FROM partidas WHERE usuario_id=? ORDER BY jugada_en', u.id), p.q('SELECT proveedor,creado FROM identidades WHERE usuario_id=?', u.id)]);
     return p.json(`{"cuenta":${JSON.stringify({ ...ficha(u), entra_con: c.results })},"datos":${une(d.results, 'clave', 'valor')},"partidas":${JSON.stringify(g.results)}}`);
