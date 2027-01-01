@@ -234,4 +234,4 @@ const lineSan=(f,p,n=5)=>{const c=C(f),o=[];for(const u of p.split(' ').slice(0,
 const evs=c=>Math.abs(c)===1e4?'mate':Math.abs(c)>9000?(c>0?'+':'−')+'M'+(1e4-Math.abs(c)):(c>0?'+':c<0?'−':'')+d1(Math.abs(c)/100),num=i=>(i/2|0)+1+(i%2?'…':'. ');
 
 const dnav=a=>`<nav class="sub" aria-label="Datos">${[['estadisticas','Resultados'],['tiempo','Tu tiempo']].map(([h,n])=>`<a href="#${h}" ${a===h?'aria-current="page"':''}>${n}</a>`).join('')}</nav>`;
-const pnav=a=>`<nav class="sub" aria-label="Partidas">${[['partidas','Las tuyas'],['momentos','Lo mejor y lo peor'],['tacticas','Tus tácticas'],['rival','Prepara a un rival']].map(([h,n])=>`<a href="#${h}" ${a===h?'aria-current="page"':''}>${n}</a>`).join('')}</nav>`;
+const pnav=a=>`<nav class="sub" aria-label="Partidas">${[['partidas','Las tuyas'],['mipartida','Añadir una partida'],['momentos','Lo mejor y lo peor'],['tacticas','Tus tácticas'],['rival','Prepara a un rival']].map(([h,n])=>`<a href="#${h}" ${a===h?'aria-current="page"':''}>${n}</a>`).join('')}</nav>`;

@@ -55,6 +55,7 @@ Also included:
 
 - A course from scratch with 77 lessons: pieces, rules, tactics and checkmate patterns. First the idea, then more than 800 exercises to check you have learned it.
 - 40 famous games, explained or as a guess-the-move challenge.
+- Analysis of any game you add yourself: by moving the pieces, pasting a PGN or typing the moves in whatever notation you use.
 - Drills built from your own mistakes, and preparation for a specific opponent.
 - Your playing style and the openings that suit it.
 - Chess clock, rating calculator and analysis board.
