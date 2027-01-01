@@ -55,6 +55,7 @@ Y además:
 
 - Un curso desde cero con 77 lecciones: piezas, reglas, tácticas y patrones de mate. Primero la idea y luego más de 800 ejercicios para comprobar si la has aprendido.
 - 40 partidas célebres, explicadas o para adivinar la jugada.
+- En cualquier punto de una partida revisada, mueve otra pieza y te dice si es buena, por qué y cómo seguiría.
 - Análisis de cualquier partida que añadas tú: moviendo las piezas, pegando un PGN o escribiendo las jugadas en la notación que uses.
 - Repaso de tus propios fallos y preparación contra un rival concreto.
 - Tu estilo de juego y las aperturas que mejor le van.
