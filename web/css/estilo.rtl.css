@@ -293,6 +293,13 @@ button:not(.t):not(.lnk):not(.cer):not(#pfl):not(.tm):not([data-riv]):not([data-
 #tbn h3{display:flex;gap:8px;align-items:center}
 /* iPhone: al esconderse la barra de Safari, la nuestra sube unos píxeles y se veía la página por debajo. Su fondo se alarga para que no quede hueco */
 @media(max-width:760px){#nav nav::after{content:"";position:absolute;inset:100% 0 auto;height:140px;background:var(--sf);pointer-events:none}}
+
+/* compartir */
+dialog.cmpd{width:min(520px,calc(100vw - 24px));padding:26px;overflow:auto}dialog.cmpd[open]{display:block}.cmpd h2{margin:0 0 16px 44px}.cmpi{aspect-ratio:4/5;max-height:54vh;margin:0 auto 16px;display:grid;place-items:center;border-radius:12px;overflow:hidden;background:var(--bg)}.cmpi:has(img){width:fit-content}.cmpi img{display:block;height:100%;width:auto;max-width:100%;object-fit:contain}.cmpd .fl button{flex:1 1 auto}.ajn{margin:8px 0 0;color:var(--mut)}.ajn .lnk{min-height:0;color:var(--ac)}.visita #nav nav,.visita #nav .der>:not(.tm),.visita .pis.ofi{display:none!important}
+@media(max-width:760px){.visita #app{padding-bottom:0}}
+.cmpd .pis{margin:14px 0 0}
+.ref{display:inline-flex;align-items:center;gap:9px}.ref[hidden]{display:none}.ref svg{width:19px;height:19px;flex:none}.ref.va svg{animation:gira .9s linear infinite}
+@media(max-width:760px){.cab1 .fl .chq{margin-bottom:0}.cab1 .fl{margin-bottom:10px}}
 /* ajustes de la versión árabe: lo que se dibuja sobre el tablero no se da la vuelta */
 .board,.bx,.bw,svg,canvas,.mv,.num{direction:ltr}
 

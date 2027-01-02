@@ -57,6 +57,7 @@ Y además:
 - 40 partidas célebres, explicadas o para adivinar la jugada.
 - En cualquier punto de una partida revisada, mueve otra pieza y te dice si es buena, por qué y cómo seguiría.
 - Análisis de cualquier partida que añadas tú: moviendo las piezas, pegando un PGN o escribiendo las jugadas en la notación que uses.
+- Comparte una partida revisada o el problema del día con un enlace y una imagen. Quien lo abre no necesita cuenta, y la partida va dentro del enlace, sin guardarse en el servidor.
 - Repaso de tus propios fallos y preparación contra un rival concreto.
 - Tu estilo de juego y las aperturas que mejor le van.
 - Reloj de ajedrez, calculadora de Elo y tablero de análisis.
